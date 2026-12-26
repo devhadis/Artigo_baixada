@@ -1,0 +1,1717 @@
+﻿codigo_ibge,municipio,ano,codigo_cnae,setor,indicador,valor,valor_original
+3300456,Belford Roxo,2022,117897,Total,unidades_locais,6562.0,6562
+3300456,Belford Roxo,2022,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",unidades_locais,3.0,3
+3300456,Belford Roxo,2022,116880,B Indústrias extrativas,unidades_locais,6.0,6
+3300456,Belford Roxo,2022,116910,C Indústrias de transformação,unidades_locais,414.0,414
+3300456,Belford Roxo,2022,117296,D Eletricidade e gás,unidades_locais,3.0,3
+3300456,Belford Roxo,2022,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",unidades_locais,40.0,40
+3300456,Belford Roxo,2022,117329,F Construção,unidades_locais,431.0,431
+3300456,Belford Roxo,2022,117363,G Comércio; reparação de veículos automotores e motocicletas,unidades_locais,2445.0,2445
+3300456,Belford Roxo,2022,117484,"H Transporte, armazenagem e correio",unidades_locais,262.0,262
+3300456,Belford Roxo,2022,117543,I Alojamento e alimentação,unidades_locais,270.0,270
+3300456,Belford Roxo,2022,117555,J Informação e comunicação,unidades_locais,104.0,104
+3300456,Belford Roxo,2022,117608,"K Atividades financeiras, de seguros e serviços relacionados",unidades_locais,64.0,64
+3300456,Belford Roxo,2022,117666,L Atividades imobiliárias,unidades_locais,34.0,34
+3300456,Belford Roxo,2022,117673,"M Atividades profissionais, científicas e técnicas",unidades_locais,236.0,236
+3300456,Belford Roxo,2022,117714,N Atividades administrativas e serviços complementares,unidades_locais,316.0,316
+3300456,Belford Roxo,2022,117774,"O Administração pública, defesa e seguridade social",unidades_locais,16.0,16
+3300456,Belford Roxo,2022,117788,P Educação,unidades_locais,413.0,413
+3300456,Belford Roxo,2022,117810,Q Saúde humana e serviços sociais,unidades_locais,226.0,226
+3300456,Belford Roxo,2022,117838,"R Artes, cultura, esporte e recreação",unidades_locais,105.0,105
+3300456,Belford Roxo,2022,117861,S Outras atividades de serviços,unidades_locais,1174.0,1174
+3300456,Belford Roxo,2022,117888,T Serviços domésticos,unidades_locais,,-
+3300456,Belford Roxo,2022,117892,U Organismos internacionais e outras instituições extraterritoriais,unidades_locais,,-
+3300456,Belford Roxo,2023,117897,Total,unidades_locais,6908.0,6908
+3300456,Belford Roxo,2023,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",unidades_locais,3.0,3
+3300456,Belford Roxo,2023,116880,B Indústrias extrativas,unidades_locais,5.0,5
+3300456,Belford Roxo,2023,116910,C Indústrias de transformação,unidades_locais,415.0,415
+3300456,Belford Roxo,2023,117296,D Eletricidade e gás,unidades_locais,4.0,4
+3300456,Belford Roxo,2023,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",unidades_locais,38.0,38
+3300456,Belford Roxo,2023,117329,F Construção,unidades_locais,422.0,422
+3300456,Belford Roxo,2023,117363,G Comércio; reparação de veículos automotores e motocicletas,unidades_locais,2543.0,2543
+3300456,Belford Roxo,2023,117484,"H Transporte, armazenagem e correio",unidades_locais,259.0,259
+3300456,Belford Roxo,2023,117543,I Alojamento e alimentação,unidades_locais,262.0,262
+3300456,Belford Roxo,2023,117555,J Informação e comunicação,unidades_locais,115.0,115
+3300456,Belford Roxo,2023,117608,"K Atividades financeiras, de seguros e serviços relacionados",unidades_locais,72.0,72
+3300456,Belford Roxo,2023,117666,L Atividades imobiliárias,unidades_locais,36.0,36
+3300456,Belford Roxo,2023,117673,"M Atividades profissionais, científicas e técnicas",unidades_locais,269.0,269
+3300456,Belford Roxo,2023,117714,N Atividades administrativas e serviços complementares,unidades_locais,360.0,360
+3300456,Belford Roxo,2023,117774,"O Administração pública, defesa e seguridade social",unidades_locais,23.0,23
+3300456,Belford Roxo,2023,117788,P Educação,unidades_locais,451.0,451
+3300456,Belford Roxo,2023,117810,Q Saúde humana e serviços sociais,unidades_locais,276.0,276
+3300456,Belford Roxo,2023,117838,"R Artes, cultura, esporte e recreação",unidades_locais,110.0,110
+3300456,Belford Roxo,2023,117861,S Outras atividades de serviços,unidades_locais,1245.0,1245
+3300456,Belford Roxo,2023,117888,T Serviços domésticos,unidades_locais,,-
+3300456,Belford Roxo,2023,117892,U Organismos internacionais e outras instituições extraterritoriais,unidades_locais,,-
+3300456,Belford Roxo,2022,117897,Total,pessoal_ocupado_total,47870.0,47870
+3300456,Belford Roxo,2022,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_total,10.0,10
+3300456,Belford Roxo,2022,116880,B Indústrias extrativas,pessoal_ocupado_total,16.0,16
+3300456,Belford Roxo,2022,116910,C Indústrias de transformação,pessoal_ocupado_total,2445.0,2445
+3300456,Belford Roxo,2022,117296,D Eletricidade e gás,pessoal_ocupado_total,21.0,21
+3300456,Belford Roxo,2022,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_total,163.0,163
+3300456,Belford Roxo,2022,117329,F Construção,pessoal_ocupado_total,1358.0,1358
+3300456,Belford Roxo,2022,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_total,11575.0,11575
+3300456,Belford Roxo,2022,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_total,4130.0,4130
+3300456,Belford Roxo,2022,117543,I Alojamento e alimentação,pessoal_ocupado_total,1196.0,1196
+3300456,Belford Roxo,2022,117555,J Informação e comunicação,pessoal_ocupado_total,286.0,286
+3300456,Belford Roxo,2022,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_total,292.0,292
+3300456,Belford Roxo,2022,117666,L Atividades imobiliárias,pessoal_ocupado_total,58.0,58
+3300456,Belford Roxo,2022,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_total,588.0,588
+3300456,Belford Roxo,2022,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_total,1357.0,1357
+3300456,Belford Roxo,2022,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_total,19093.0,19093
+3300456,Belford Roxo,2022,117788,P Educação,pessoal_ocupado_total,2531.0,2531
+3300456,Belford Roxo,2022,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_total,1025.0,1025
+3300456,Belford Roxo,2022,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_total,323.0,323
+3300456,Belford Roxo,2022,117861,S Outras atividades de serviços,pessoal_ocupado_total,1403.0,1403
+3300456,Belford Roxo,2022,117888,T Serviços domésticos,pessoal_ocupado_total,,-
+3300456,Belford Roxo,2022,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_total,,-
+3300456,Belford Roxo,2023,117897,Total,pessoal_ocupado_total,57817.0,57817
+3300456,Belford Roxo,2023,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_total,9.0,9
+3300456,Belford Roxo,2023,116880,B Indústrias extrativas,pessoal_ocupado_total,8.0,8
+3300456,Belford Roxo,2023,116910,C Indústrias de transformação,pessoal_ocupado_total,2521.0,2521
+3300456,Belford Roxo,2023,117296,D Eletricidade e gás,pessoal_ocupado_total,18.0,18
+3300456,Belford Roxo,2023,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_total,162.0,162
+3300456,Belford Roxo,2023,117329,F Construção,pessoal_ocupado_total,1368.0,1368
+3300456,Belford Roxo,2023,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_total,11367.0,11367
+3300456,Belford Roxo,2023,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_total,4011.0,4011
+3300456,Belford Roxo,2023,117543,I Alojamento e alimentação,pessoal_ocupado_total,1257.0,1257
+3300456,Belford Roxo,2023,117555,J Informação e comunicação,pessoal_ocupado_total,329.0,329
+3300456,Belford Roxo,2023,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_total,321.0,321
+3300456,Belford Roxo,2023,117666,L Atividades imobiliárias,pessoal_ocupado_total,65.0,65
+3300456,Belford Roxo,2023,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_total,678.0,678
+3300456,Belford Roxo,2023,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_total,1577.0,1577
+3300456,Belford Roxo,2023,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_total,28085.0,28085
+3300456,Belford Roxo,2023,117788,P Educação,pessoal_ocupado_total,2652.0,2652
+3300456,Belford Roxo,2023,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_total,1606.0,1606
+3300456,Belford Roxo,2023,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_total,346.0,346
+3300456,Belford Roxo,2023,117861,S Outras atividades de serviços,pessoal_ocupado_total,1437.0,1437
+3300456,Belford Roxo,2023,117888,T Serviços domésticos,pessoal_ocupado_total,,-
+3300456,Belford Roxo,2023,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_total,,-
+3300456,Belford Roxo,2022,117897,Total,pessoal_ocupado_assalariado,39800.0,39800
+3300456,Belford Roxo,2022,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_assalariado,4.0,4
+3300456,Belford Roxo,2022,116880,B Indústrias extrativas,pessoal_ocupado_assalariado,10.0,10
+3300456,Belford Roxo,2022,116910,C Indústrias de transformação,pessoal_ocupado_assalariado,1841.0,1841
+3300456,Belford Roxo,2022,117296,D Eletricidade e gás,pessoal_ocupado_assalariado,21.0,21
+3300456,Belford Roxo,2022,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_assalariado,115.0,115
+3300456,Belford Roxo,2022,117329,F Construção,pessoal_ocupado_assalariado,730.0,730
+3300456,Belford Roxo,2022,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_assalariado,8434.0,8434
+3300456,Belford Roxo,2022,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_assalariado,3814.0,3814
+3300456,Belford Roxo,2022,117543,I Alojamento e alimentação,pessoal_ocupado_assalariado,855.0,855
+3300456,Belford Roxo,2022,117555,J Informação e comunicação,pessoal_ocupado_assalariado,141.0,141
+3300456,Belford Roxo,2022,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_assalariado,236.0,236
+3300456,Belford Roxo,2022,117666,L Atividades imobiliárias,pessoal_ocupado_assalariado,5.0,5
+3300456,Belford Roxo,2022,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_assalariado,278.0,278
+3300456,Belford Roxo,2022,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_assalariado,1000.0,1000
+3300456,Belford Roxo,2022,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_assalariado,19093.0,19093
+3300456,Belford Roxo,2022,117788,P Educação,pessoal_ocupado_assalariado,2029.0,2029
+3300456,Belford Roxo,2022,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_assalariado,731.0,731
+3300456,Belford Roxo,2022,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_assalariado,176.0,176
+3300456,Belford Roxo,2022,117861,S Outras atividades de serviços,pessoal_ocupado_assalariado,287.0,287
+3300456,Belford Roxo,2022,117888,T Serviços domésticos,pessoal_ocupado_assalariado,,-
+3300456,Belford Roxo,2022,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_assalariado,,-
+3300456,Belford Roxo,2023,117897,Total,pessoal_ocupado_assalariado,49388.0,49388
+3300456,Belford Roxo,2023,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_assalariado,3.0,3
+3300456,Belford Roxo,2023,116880,B Indústrias extrativas,pessoal_ocupado_assalariado,3.0,3
+3300456,Belford Roxo,2023,116910,C Indústrias de transformação,pessoal_ocupado_assalariado,1941.0,1941
+3300456,Belford Roxo,2023,117296,D Eletricidade e gás,pessoal_ocupado_assalariado,18.0,18
+3300456,Belford Roxo,2023,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_assalariado,123.0,123
+3300456,Belford Roxo,2023,117329,F Construção,pessoal_ocupado_assalariado,776.0,776
+3300456,Belford Roxo,2023,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_assalariado,8211.0,8211
+3300456,Belford Roxo,2023,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_assalariado,3698.0,3698
+3300456,Belford Roxo,2023,117543,I Alojamento e alimentação,pessoal_ocupado_assalariado,936.0,936
+3300456,Belford Roxo,2023,117555,J Informação e comunicação,pessoal_ocupado_assalariado,163.0,163
+3300456,Belford Roxo,2023,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_assalariado,252.0,252
+3300456,Belford Roxo,2023,117666,L Atividades imobiliárias,pessoal_ocupado_assalariado,10.0,10
+3300456,Belford Roxo,2023,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_assalariado,330.0,330
+3300456,Belford Roxo,2023,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_assalariado,1128.0,1128
+3300456,Belford Roxo,2023,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_assalariado,28075.0,28075
+3300456,Belford Roxo,2023,117788,P Educação,pessoal_ocupado_assalariado,2024.0,2024
+3300456,Belford Roxo,2023,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_assalariado,1252.0,1252
+3300456,Belford Roxo,2023,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_assalariado,191.0,191
+3300456,Belford Roxo,2023,117861,S Outras atividades de serviços,pessoal_ocupado_assalariado,254.0,254
+3300456,Belford Roxo,2023,117888,T Serviços domésticos,pessoal_ocupado_assalariado,,-
+3300456,Belford Roxo,2023,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_assalariado,,-
+3301702,Duque de Caxias,2022,117897,Total,unidades_locais,24907.0,24907
+3301702,Duque de Caxias,2022,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",unidades_locais,24.0,24
+3301702,Duque de Caxias,2022,116880,B Indústrias extrativas,unidades_locais,37.0,37
+3301702,Duque de Caxias,2022,116910,C Indústrias de transformação,unidades_locais,1995.0,1995
+3301702,Duque de Caxias,2022,117296,D Eletricidade e gás,unidades_locais,27.0,27
+3301702,Duque de Caxias,2022,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",unidades_locais,177.0,177
+3301702,Duque de Caxias,2022,117329,F Construção,unidades_locais,1384.0,1384
+3301702,Duque de Caxias,2022,117363,G Comércio; reparação de veículos automotores e motocicletas,unidades_locais,9448.0,9448
+3301702,Duque de Caxias,2022,117484,"H Transporte, armazenagem e correio",unidades_locais,1637.0,1637
+3301702,Duque de Caxias,2022,117543,I Alojamento e alimentação,unidades_locais,1206.0,1206
+3301702,Duque de Caxias,2022,117555,J Informação e comunicação,unidades_locais,525.0,525
+3301702,Duque de Caxias,2022,117608,"K Atividades financeiras, de seguros e serviços relacionados",unidades_locais,305.0,305
+3301702,Duque de Caxias,2022,117666,L Atividades imobiliárias,unidades_locais,282.0,282
+3301702,Duque de Caxias,2022,117673,"M Atividades profissionais, científicas e técnicas",unidades_locais,1177.0,1177
+3301702,Duque de Caxias,2022,117714,N Atividades administrativas e serviços complementares,unidades_locais,1603.0,1603
+3301702,Duque de Caxias,2022,117774,"O Administração pública, defesa e seguridade social",unidades_locais,28.0,28
+3301702,Duque de Caxias,2022,117788,P Educação,unidades_locais,1061.0,1061
+3301702,Duque de Caxias,2022,117810,Q Saúde humana e serviços sociais,unidades_locais,1082.0,1082
+3301702,Duque de Caxias,2022,117838,"R Artes, cultura, esporte e recreação",unidades_locais,294.0,294
+3301702,Duque de Caxias,2022,117861,S Outras atividades de serviços,unidades_locais,2614.0,2614
+3301702,Duque de Caxias,2022,117888,T Serviços domésticos,unidades_locais,,-
+3301702,Duque de Caxias,2022,117892,U Organismos internacionais e outras instituições extraterritoriais,unidades_locais,1.0,1
+3301702,Duque de Caxias,2023,117897,Total,unidades_locais,26362.0,26362
+3301702,Duque de Caxias,2023,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",unidades_locais,25.0,25
+3301702,Duque de Caxias,2023,116880,B Indústrias extrativas,unidades_locais,39.0,39
+3301702,Duque de Caxias,2023,116910,C Indústrias de transformação,unidades_locais,2085.0,2085
+3301702,Duque de Caxias,2023,117296,D Eletricidade e gás,unidades_locais,28.0,28
+3301702,Duque de Caxias,2023,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",unidades_locais,185.0,185
+3301702,Duque de Caxias,2023,117329,F Construção,unidades_locais,1480.0,1480
+3301702,Duque de Caxias,2023,117363,G Comércio; reparação de veículos automotores e motocicletas,unidades_locais,9906.0,9906
+3301702,Duque de Caxias,2023,117484,"H Transporte, armazenagem e correio",unidades_locais,1704.0,1704
+3301702,Duque de Caxias,2023,117543,I Alojamento e alimentação,unidades_locais,1298.0,1298
+3301702,Duque de Caxias,2023,117555,J Informação e comunicação,unidades_locais,577.0,577
+3301702,Duque de Caxias,2023,117608,"K Atividades financeiras, de seguros e serviços relacionados",unidades_locais,324.0,324
+3301702,Duque de Caxias,2023,117666,L Atividades imobiliárias,unidades_locais,301.0,301
+3301702,Duque de Caxias,2023,117673,"M Atividades profissionais, científicas e técnicas",unidades_locais,1327.0,1327
+3301702,Duque de Caxias,2023,117714,N Atividades administrativas e serviços complementares,unidades_locais,1699.0,1699
+3301702,Duque de Caxias,2023,117774,"O Administração pública, defesa e seguridade social",unidades_locais,30.0,30
+3301702,Duque de Caxias,2023,117788,P Educação,unidades_locais,1123.0,1123
+3301702,Duque de Caxias,2023,117810,Q Saúde humana e serviços sociais,unidades_locais,1212.0,1212
+3301702,Duque de Caxias,2023,117838,"R Artes, cultura, esporte e recreação",unidades_locais,308.0,308
+3301702,Duque de Caxias,2023,117861,S Outras atividades de serviços,unidades_locais,2710.0,2710
+3301702,Duque de Caxias,2023,117888,T Serviços domésticos,unidades_locais,,-
+3301702,Duque de Caxias,2023,117892,U Organismos internacionais e outras instituições extraterritoriais,unidades_locais,1.0,1
+3301702,Duque de Caxias,2022,117897,Total,pessoal_ocupado_total,188068.0,188068
+3301702,Duque de Caxias,2022,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_total,,X
+3301702,Duque de Caxias,2022,116880,B Indústrias extrativas,pessoal_ocupado_total,244.0,244
+3301702,Duque de Caxias,2022,116910,C Indústrias de transformação,pessoal_ocupado_total,19801.0,19801
+3301702,Duque de Caxias,2022,117296,D Eletricidade e gás,pessoal_ocupado_total,226.0,226
+3301702,Duque de Caxias,2022,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_total,2080.0,2080
+3301702,Duque de Caxias,2022,117329,F Construção,pessoal_ocupado_total,7513.0,7513
+3301702,Duque de Caxias,2022,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_total,62633.0,62633
+3301702,Duque de Caxias,2022,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_total,20012.0,20012
+3301702,Duque de Caxias,2022,117543,I Alojamento e alimentação,pessoal_ocupado_total,7804.0,7804
+3301702,Duque de Caxias,2022,117555,J Informação e comunicação,pessoal_ocupado_total,1976.0,1976
+3301702,Duque de Caxias,2022,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_total,1641.0,1641
+3301702,Duque de Caxias,2022,117666,L Atividades imobiliárias,pessoal_ocupado_total,790.0,790
+3301702,Duque de Caxias,2022,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_total,4098.0,4098
+3301702,Duque de Caxias,2022,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_total,18946.0,18946
+3301702,Duque de Caxias,2022,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_total,15988.0,15988
+3301702,Duque de Caxias,2022,117788,P Educação,pessoal_ocupado_total,8907.0,8907
+3301702,Duque de Caxias,2022,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_total,9453.0,9453
+3301702,Duque de Caxias,2022,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_total,1117.0,1117
+3301702,Duque de Caxias,2022,117861,S Outras atividades de serviços,pessoal_ocupado_total,4732.0,4732
+3301702,Duque de Caxias,2022,117888,T Serviços domésticos,pessoal_ocupado_total,,-
+3301702,Duque de Caxias,2022,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_total,,X
+3301702,Duque de Caxias,2023,117897,Total,pessoal_ocupado_total,193474.0,193474
+3301702,Duque de Caxias,2023,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_total,,X
+3301702,Duque de Caxias,2023,116880,B Indústrias extrativas,pessoal_ocupado_total,216.0,216
+3301702,Duque de Caxias,2023,116910,C Indústrias de transformação,pessoal_ocupado_total,20340.0,20340
+3301702,Duque de Caxias,2023,117296,D Eletricidade e gás,pessoal_ocupado_total,216.0,216
+3301702,Duque de Caxias,2023,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_total,2474.0,2474
+3301702,Duque de Caxias,2023,117329,F Construção,pessoal_ocupado_total,7757.0,7757
+3301702,Duque de Caxias,2023,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_total,61396.0,61396
+3301702,Duque de Caxias,2023,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_total,20574.0,20574
+3301702,Duque de Caxias,2023,117543,I Alojamento e alimentação,pessoal_ocupado_total,8574.0,8574
+3301702,Duque de Caxias,2023,117555,J Informação e comunicação,pessoal_ocupado_total,2112.0,2112
+3301702,Duque de Caxias,2023,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_total,1562.0,1562
+3301702,Duque de Caxias,2023,117666,L Atividades imobiliárias,pessoal_ocupado_total,911.0,911
+3301702,Duque de Caxias,2023,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_total,4549.0,4549
+3301702,Duque de Caxias,2023,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_total,21929.0,21929
+3301702,Duque de Caxias,2023,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_total,16576.0,16576
+3301702,Duque de Caxias,2023,117788,P Educação,pessoal_ocupado_total,8937.0,8937
+3301702,Duque de Caxias,2023,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_total,9204.0,9204
+3301702,Duque de Caxias,2023,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_total,1132.0,1132
+3301702,Duque de Caxias,2023,117861,S Outras atividades de serviços,pessoal_ocupado_total,4890.0,4890
+3301702,Duque de Caxias,2023,117888,T Serviços domésticos,pessoal_ocupado_total,,-
+3301702,Duque de Caxias,2023,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_total,,X
+3301702,Duque de Caxias,2022,117897,Total,pessoal_ocupado_assalariado,157458.0,157458
+3301702,Duque de Caxias,2022,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_assalariado,,X
+3301702,Duque de Caxias,2022,116880,B Indústrias extrativas,pessoal_ocupado_assalariado,227.0,227
+3301702,Duque de Caxias,2022,116910,C Indústrias de transformação,pessoal_ocupado_assalariado,17126.0,17126
+3301702,Duque de Caxias,2022,117296,D Eletricidade e gás,pessoal_ocupado_assalariado,217.0,217
+3301702,Duque de Caxias,2022,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_assalariado,1878.0,1878
+3301702,Duque de Caxias,2022,117329,F Construção,pessoal_ocupado_assalariado,5659.0,5659
+3301702,Duque de Caxias,2022,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_assalariado,50872.0,50872
+3301702,Duque de Caxias,2022,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_assalariado,18240.0,18240
+3301702,Duque de Caxias,2022,117543,I Alojamento e alimentação,pessoal_ocupado_assalariado,6229.0,6229
+3301702,Duque de Caxias,2022,117555,J Informação e comunicação,pessoal_ocupado_assalariado,1340.0,1340
+3301702,Duque de Caxias,2022,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_assalariado,1272.0,1272
+3301702,Duque de Caxias,2022,117666,L Atividades imobiliárias,pessoal_ocupado_assalariado,313.0,313
+3301702,Duque de Caxias,2022,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_assalariado,2559.0,2559
+3301702,Duque de Caxias,2022,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_assalariado,17182.0,17182
+3301702,Duque de Caxias,2022,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_assalariado,15986.0,15986
+3301702,Duque de Caxias,2022,117788,P Educação,pessoal_ocupado_assalariado,7652.0,7652
+3301702,Duque de Caxias,2022,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_assalariado,7763.0,7763
+3301702,Duque de Caxias,2022,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_assalariado,731.0,731
+3301702,Duque de Caxias,2022,117861,S Outras atividades de serviços,pessoal_ocupado_assalariado,2144.0,2144
+3301702,Duque de Caxias,2022,117888,T Serviços domésticos,pessoal_ocupado_assalariado,,-
+3301702,Duque de Caxias,2022,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_assalariado,,X
+3301702,Duque de Caxias,2023,117897,Total,pessoal_ocupado_assalariado,161854.0,161854
+3301702,Duque de Caxias,2023,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_assalariado,,X
+3301702,Duque de Caxias,2023,116880,B Indústrias extrativas,pessoal_ocupado_assalariado,201.0,201
+3301702,Duque de Caxias,2023,116910,C Indústrias de transformação,pessoal_ocupado_assalariado,17646.0,17646
+3301702,Duque de Caxias,2023,117296,D Eletricidade e gás,pessoal_ocupado_assalariado,207.0,207
+3301702,Duque de Caxias,2023,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_assalariado,2270.0,2270
+3301702,Duque de Caxias,2023,117329,F Construção,pessoal_ocupado_assalariado,5853.0,5853
+3301702,Duque de Caxias,2023,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_assalariado,49444.0,49444
+3301702,Duque de Caxias,2023,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_assalariado,18787.0,18787
+3301702,Duque de Caxias,2023,117543,I Alojamento e alimentação,pessoal_ocupado_assalariado,6967.0,6967
+3301702,Duque de Caxias,2023,117555,J Informação e comunicação,pessoal_ocupado_assalariado,1426.0,1426
+3301702,Duque de Caxias,2023,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_assalariado,1155.0,1155
+3301702,Duque de Caxias,2023,117666,L Atividades imobiliárias,pessoal_ocupado_assalariado,380.0,380
+3301702,Duque de Caxias,2023,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_assalariado,2828.0,2828
+3301702,Duque de Caxias,2023,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_assalariado,20079.0,20079
+3301702,Duque de Caxias,2023,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_assalariado,16576.0,16576
+3301702,Duque de Caxias,2023,117788,P Educação,pessoal_ocupado_assalariado,7616.0,7616
+3301702,Duque de Caxias,2023,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_assalariado,7382.0,7382
+3301702,Duque de Caxias,2023,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_assalariado,721.0,721
+3301702,Duque de Caxias,2023,117861,S Outras atividades de serviços,pessoal_ocupado_assalariado,2242.0,2242
+3301702,Duque de Caxias,2023,117888,T Serviços domésticos,pessoal_ocupado_assalariado,,-
+3301702,Duque de Caxias,2023,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_assalariado,,X
+3301850,Guapimirim,2022,117897,Total,unidades_locais,1775.0,1775
+3301850,Guapimirim,2022,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",unidades_locais,13.0,13
+3301850,Guapimirim,2022,116880,B Indústrias extrativas,unidades_locais,5.0,5
+3301850,Guapimirim,2022,116910,C Indústrias de transformação,unidades_locais,112.0,112
+3301850,Guapimirim,2022,117296,D Eletricidade e gás,unidades_locais,10.0,10
+3301850,Guapimirim,2022,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",unidades_locais,3.0,3
+3301850,Guapimirim,2022,117329,F Construção,unidades_locais,84.0,84
+3301850,Guapimirim,2022,117363,G Comércio; reparação de veículos automotores e motocicletas,unidades_locais,602.0,602
+3301850,Guapimirim,2022,117484,"H Transporte, armazenagem e correio",unidades_locais,55.0,55
+3301850,Guapimirim,2022,117543,I Alojamento e alimentação,unidades_locais,84.0,84
+3301850,Guapimirim,2022,117555,J Informação e comunicação,unidades_locais,170.0,170
+3301850,Guapimirim,2022,117608,"K Atividades financeiras, de seguros e serviços relacionados",unidades_locais,16.0,16
+3301850,Guapimirim,2022,117666,L Atividades imobiliárias,unidades_locais,30.0,30
+3301850,Guapimirim,2022,117673,"M Atividades profissionais, científicas e técnicas",unidades_locais,93.0,93
+3301850,Guapimirim,2022,117714,N Atividades administrativas e serviços complementares,unidades_locais,129.0,129
+3301850,Guapimirim,2022,117774,"O Administração pública, defesa e seguridade social",unidades_locais,12.0,12
+3301850,Guapimirim,2022,117788,P Educação,unidades_locais,66.0,66
+3301850,Guapimirim,2022,117810,Q Saúde humana e serviços sociais,unidades_locais,61.0,61
+3301850,Guapimirim,2022,117838,"R Artes, cultura, esporte e recreação",unidades_locais,39.0,39
+3301850,Guapimirim,2022,117861,S Outras atividades de serviços,unidades_locais,191.0,191
+3301850,Guapimirim,2022,117888,T Serviços domésticos,unidades_locais,,-
+3301850,Guapimirim,2022,117892,U Organismos internacionais e outras instituições extraterritoriais,unidades_locais,,-
+3301850,Guapimirim,2023,117897,Total,unidades_locais,1870.0,1870
+3301850,Guapimirim,2023,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",unidades_locais,19.0,19
+3301850,Guapimirim,2023,116880,B Indústrias extrativas,unidades_locais,5.0,5
+3301850,Guapimirim,2023,116910,C Indústrias de transformação,unidades_locais,117.0,117
+3301850,Guapimirim,2023,117296,D Eletricidade e gás,unidades_locais,11.0,11
+3301850,Guapimirim,2023,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",unidades_locais,4.0,4
+3301850,Guapimirim,2023,117329,F Construção,unidades_locais,89.0,89
+3301850,Guapimirim,2023,117363,G Comércio; reparação de veículos automotores e motocicletas,unidades_locais,623.0,623
+3301850,Guapimirim,2023,117484,"H Transporte, armazenagem e correio",unidades_locais,57.0,57
+3301850,Guapimirim,2023,117543,I Alojamento e alimentação,unidades_locais,93.0,93
+3301850,Guapimirim,2023,117555,J Informação e comunicação,unidades_locais,161.0,161
+3301850,Guapimirim,2023,117608,"K Atividades financeiras, de seguros e serviços relacionados",unidades_locais,18.0,18
+3301850,Guapimirim,2023,117666,L Atividades imobiliárias,unidades_locais,30.0,30
+3301850,Guapimirim,2023,117673,"M Atividades profissionais, científicas e técnicas",unidades_locais,103.0,103
+3301850,Guapimirim,2023,117714,N Atividades administrativas e serviços complementares,unidades_locais,130.0,130
+3301850,Guapimirim,2023,117774,"O Administração pública, defesa e seguridade social",unidades_locais,13.0,13
+3301850,Guapimirim,2023,117788,P Educação,unidades_locais,81.0,81
+3301850,Guapimirim,2023,117810,Q Saúde humana e serviços sociais,unidades_locais,78.0,78
+3301850,Guapimirim,2023,117838,"R Artes, cultura, esporte e recreação",unidades_locais,40.0,40
+3301850,Guapimirim,2023,117861,S Outras atividades de serviços,unidades_locais,198.0,198
+3301850,Guapimirim,2023,117888,T Serviços domésticos,unidades_locais,,-
+3301850,Guapimirim,2023,117892,U Organismos internacionais e outras instituições extraterritoriais,unidades_locais,,-
+3301850,Guapimirim,2022,117897,Total,pessoal_ocupado_total,11495.0,11495
+3301850,Guapimirim,2022,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_total,45.0,45
+3301850,Guapimirim,2022,116880,B Indústrias extrativas,pessoal_ocupado_total,30.0,30
+3301850,Guapimirim,2022,116910,C Indústrias de transformação,pessoal_ocupado_total,1058.0,1058
+3301850,Guapimirim,2022,117296,D Eletricidade e gás,pessoal_ocupado_total,5.0,5
+3301850,Guapimirim,2022,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_total,51.0,51
+3301850,Guapimirim,2022,117329,F Construção,pessoal_ocupado_total,347.0,347
+3301850,Guapimirim,2022,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_total,2557.0,2557
+3301850,Guapimirim,2022,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_total,214.0,214
+3301850,Guapimirim,2022,117543,I Alojamento e alimentação,pessoal_ocupado_total,470.0,470
+3301850,Guapimirim,2022,117555,J Informação e comunicação,pessoal_ocupado_total,447.0,447
+3301850,Guapimirim,2022,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_total,73.0,73
+3301850,Guapimirim,2022,117666,L Atividades imobiliárias,pessoal_ocupado_total,57.0,57
+3301850,Guapimirim,2022,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_total,725.0,725
+3301850,Guapimirim,2022,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_total,624.0,624
+3301850,Guapimirim,2022,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_total,4054.0,4054
+3301850,Guapimirim,2022,117788,P Educação,pessoal_ocupado_total,279.0,279
+3301850,Guapimirim,2022,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_total,181.0,181
+3301850,Guapimirim,2022,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_total,87.0,87
+3301850,Guapimirim,2022,117861,S Outras atividades de serviços,pessoal_ocupado_total,191.0,191
+3301850,Guapimirim,2022,117888,T Serviços domésticos,pessoal_ocupado_total,,-
+3301850,Guapimirim,2022,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_total,,-
+3301850,Guapimirim,2023,117897,Total,pessoal_ocupado_total,12728.0,12728
+3301850,Guapimirim,2023,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_total,62.0,62
+3301850,Guapimirim,2023,116880,B Indústrias extrativas,pessoal_ocupado_total,31.0,31
+3301850,Guapimirim,2023,116910,C Indústrias de transformação,pessoal_ocupado_total,1150.0,1150
+3301850,Guapimirim,2023,117296,D Eletricidade e gás,pessoal_ocupado_total,4.0,4
+3301850,Guapimirim,2023,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_total,43.0,43
+3301850,Guapimirim,2023,117329,F Construção,pessoal_ocupado_total,350.0,350
+3301850,Guapimirim,2023,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_total,2510.0,2510
+3301850,Guapimirim,2023,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_total,198.0,198
+3301850,Guapimirim,2023,117543,I Alojamento e alimentação,pessoal_ocupado_total,485.0,485
+3301850,Guapimirim,2023,117555,J Informação e comunicação,pessoal_ocupado_total,393.0,393
+3301850,Guapimirim,2023,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_total,74.0,74
+3301850,Guapimirim,2023,117666,L Atividades imobiliárias,pessoal_ocupado_total,58.0,58
+3301850,Guapimirim,2023,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_total,750.0,750
+3301850,Guapimirim,2023,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_total,932.0,932
+3301850,Guapimirim,2023,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_total,4531.0,4531
+3301850,Guapimirim,2023,117788,P Educação,pessoal_ocupado_total,321.0,321
+3301850,Guapimirim,2023,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_total,516.0,516
+3301850,Guapimirim,2023,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_total,99.0,99
+3301850,Guapimirim,2023,117861,S Outras atividades de serviços,pessoal_ocupado_total,221.0,221
+3301850,Guapimirim,2023,117888,T Serviços domésticos,pessoal_ocupado_total,,-
+3301850,Guapimirim,2023,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_total,,-
+3301850,Guapimirim,2022,117897,Total,pessoal_ocupado_assalariado,9108.0,9108
+3301850,Guapimirim,2022,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_assalariado,16.0,16
+3301850,Guapimirim,2022,116880,B Indústrias extrativas,pessoal_ocupado_assalariado,21.0,21
+3301850,Guapimirim,2022,116910,C Indústrias de transformação,pessoal_ocupado_assalariado,905.0,905
+3301850,Guapimirim,2022,117296,D Eletricidade e gás,pessoal_ocupado_assalariado,1.0,1
+3301850,Guapimirim,2022,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_assalariado,47.0,47
+3301850,Guapimirim,2022,117329,F Construção,pessoal_ocupado_assalariado,214.0,214
+3301850,Guapimirim,2022,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_assalariado,1777.0,1777
+3301850,Guapimirim,2022,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_assalariado,151.0,151
+3301850,Guapimirim,2022,117543,I Alojamento e alimentação,pessoal_ocupado_assalariado,353.0,353
+3301850,Guapimirim,2022,117555,J Informação e comunicação,pessoal_ocupado_assalariado,125.0,125
+3301850,Guapimirim,2022,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_assalariado,53.0,53
+3301850,Guapimirim,2022,117666,L Atividades imobiliárias,pessoal_ocupado_assalariado,2.0,2
+3301850,Guapimirim,2022,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_assalariado,585.0,585
+3301850,Guapimirim,2022,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_assalariado,461.0,461
+3301850,Guapimirim,2022,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_assalariado,4054.0,4054
+3301850,Guapimirim,2022,117788,P Educação,pessoal_ocupado_assalariado,200.0,200
+3301850,Guapimirim,2022,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_assalariado,94.0,94
+3301850,Guapimirim,2022,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_assalariado,25.0,25
+3301850,Guapimirim,2022,117861,S Outras atividades de serviços,pessoal_ocupado_assalariado,24.0,24
+3301850,Guapimirim,2022,117888,T Serviços domésticos,pessoal_ocupado_assalariado,,-
+3301850,Guapimirim,2022,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_assalariado,,-
+3301850,Guapimirim,2023,117897,Total,pessoal_ocupado_assalariado,10269.0,10269
+3301850,Guapimirim,2023,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_assalariado,27.0,27
+3301850,Guapimirim,2023,116880,B Indústrias extrativas,pessoal_ocupado_assalariado,21.0,21
+3301850,Guapimirim,2023,116910,C Indústrias de transformação,pessoal_ocupado_assalariado,1000.0,1000
+3301850,Guapimirim,2023,117296,D Eletricidade e gás,pessoal_ocupado_assalariado,,-
+3301850,Guapimirim,2023,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_assalariado,38.0,38
+3301850,Guapimirim,2023,117329,F Construção,pessoal_ocupado_assalariado,218.0,218
+3301850,Guapimirim,2023,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_assalariado,1723.0,1723
+3301850,Guapimirim,2023,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_assalariado,140.0,140
+3301850,Guapimirim,2023,117543,I Alojamento e alimentação,pessoal_ocupado_assalariado,364.0,364
+3301850,Guapimirim,2023,117555,J Informação e comunicação,pessoal_ocupado_assalariado,93.0,93
+3301850,Guapimirim,2023,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_assalariado,51.0,51
+3301850,Guapimirim,2023,117666,L Atividades imobiliárias,pessoal_ocupado_assalariado,3.0,3
+3301850,Guapimirim,2023,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_assalariado,602.0,602
+3301850,Guapimirim,2023,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_assalariado,781.0,781
+3301850,Guapimirim,2023,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_assalariado,4529.0,4529
+3301850,Guapimirim,2023,117788,P Educação,pessoal_ocupado_assalariado,221.0,221
+3301850,Guapimirim,2023,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_assalariado,390.0,390
+3301850,Guapimirim,2023,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_assalariado,34.0,34
+3301850,Guapimirim,2023,117861,S Outras atividades de serviços,pessoal_ocupado_assalariado,34.0,34
+3301850,Guapimirim,2023,117888,T Serviços domésticos,pessoal_ocupado_assalariado,,-
+3301850,Guapimirim,2023,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_assalariado,,-
+3302007,Itaguaí,2022,117897,Total,unidades_locais,3496.0,3496
+3302007,Itaguaí,2022,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",unidades_locais,14.0,14
+3302007,Itaguaí,2022,116880,B Indústrias extrativas,unidades_locais,32.0,32
+3302007,Itaguaí,2022,116910,C Indústrias de transformação,unidades_locais,165.0,165
+3302007,Itaguaí,2022,117296,D Eletricidade e gás,unidades_locais,8.0,8
+3302007,Itaguaí,2022,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",unidades_locais,19.0,19
+3302007,Itaguaí,2022,117329,F Construção,unidades_locais,226.0,226
+3302007,Itaguaí,2022,117363,G Comércio; reparação de veículos automotores e motocicletas,unidades_locais,1186.0,1186
+3302007,Itaguaí,2022,117484,"H Transporte, armazenagem e correio",unidades_locais,196.0,196
+3302007,Itaguaí,2022,117543,I Alojamento e alimentação,unidades_locais,241.0,241
+3302007,Itaguaí,2022,117555,J Informação e comunicação,unidades_locais,41.0,41
+3302007,Itaguaí,2022,117608,"K Atividades financeiras, de seguros e serviços relacionados",unidades_locais,45.0,45
+3302007,Itaguaí,2022,117666,L Atividades imobiliárias,unidades_locais,58.0,58
+3302007,Itaguaí,2022,117673,"M Atividades profissionais, científicas e técnicas",unidades_locais,157.0,157
+3302007,Itaguaí,2022,117714,N Atividades administrativas e serviços complementares,unidades_locais,218.0,218
+3302007,Itaguaí,2022,117774,"O Administração pública, defesa e seguridade social",unidades_locais,29.0,29
+3302007,Itaguaí,2022,117788,P Educação,unidades_locais,193.0,193
+3302007,Itaguaí,2022,117810,Q Saúde humana e serviços sociais,unidades_locais,167.0,167
+3302007,Itaguaí,2022,117838,"R Artes, cultura, esporte e recreação",unidades_locais,51.0,51
+3302007,Itaguaí,2022,117861,S Outras atividades de serviços,unidades_locais,450.0,450
+3302007,Itaguaí,2022,117888,T Serviços domésticos,unidades_locais,,-
+3302007,Itaguaí,2022,117892,U Organismos internacionais e outras instituições extraterritoriais,unidades_locais,,-
+3302007,Itaguaí,2023,117897,Total,unidades_locais,3666.0,3666
+3302007,Itaguaí,2023,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",unidades_locais,13.0,13
+3302007,Itaguaí,2023,116880,B Indústrias extrativas,unidades_locais,31.0,31
+3302007,Itaguaí,2023,116910,C Indústrias de transformação,unidades_locais,166.0,166
+3302007,Itaguaí,2023,117296,D Eletricidade e gás,unidades_locais,14.0,14
+3302007,Itaguaí,2023,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",unidades_locais,19.0,19
+3302007,Itaguaí,2023,117329,F Construção,unidades_locais,232.0,232
+3302007,Itaguaí,2023,117363,G Comércio; reparação de veículos automotores e motocicletas,unidades_locais,1236.0,1236
+3302007,Itaguaí,2023,117484,"H Transporte, armazenagem e correio",unidades_locais,207.0,207
+3302007,Itaguaí,2023,117543,I Alojamento e alimentação,unidades_locais,258.0,258
+3302007,Itaguaí,2023,117555,J Informação e comunicação,unidades_locais,46.0,46
+3302007,Itaguaí,2023,117608,"K Atividades financeiras, de seguros e serviços relacionados",unidades_locais,49.0,49
+3302007,Itaguaí,2023,117666,L Atividades imobiliárias,unidades_locais,59.0,59
+3302007,Itaguaí,2023,117673,"M Atividades profissionais, científicas e técnicas",unidades_locais,172.0,172
+3302007,Itaguaí,2023,117714,N Atividades administrativas e serviços complementares,unidades_locais,222.0,222
+3302007,Itaguaí,2023,117774,"O Administração pública, defesa e seguridade social",unidades_locais,32.0,32
+3302007,Itaguaí,2023,117788,P Educação,unidades_locais,191.0,191
+3302007,Itaguaí,2023,117810,Q Saúde humana e serviços sociais,unidades_locais,196.0,196
+3302007,Itaguaí,2023,117838,"R Artes, cultura, esporte e recreação",unidades_locais,57.0,57
+3302007,Itaguaí,2023,117861,S Outras atividades de serviços,unidades_locais,466.0,466
+3302007,Itaguaí,2023,117888,T Serviços domésticos,unidades_locais,,-
+3302007,Itaguaí,2023,117892,U Organismos internacionais e outras instituições extraterritoriais,unidades_locais,,-
+3302007,Itaguaí,2022,117897,Total,pessoal_ocupado_total,32698.0,32698
+3302007,Itaguaí,2022,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_total,65.0,65
+3302007,Itaguaí,2022,116880,B Indústrias extrativas,pessoal_ocupado_total,365.0,365
+3302007,Itaguaí,2022,116910,C Indústrias de transformação,pessoal_ocupado_total,3734.0,3734
+3302007,Itaguaí,2022,117296,D Eletricidade e gás,pessoal_ocupado_total,110.0,110
+3302007,Itaguaí,2022,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_total,233.0,233
+3302007,Itaguaí,2022,117329,F Construção,pessoal_ocupado_total,2808.0,2808
+3302007,Itaguaí,2022,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_total,6103.0,6103
+3302007,Itaguaí,2022,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_total,3515.0,3515
+3302007,Itaguaí,2022,117543,I Alojamento e alimentação,pessoal_ocupado_total,1556.0,1556
+3302007,Itaguaí,2022,117555,J Informação e comunicação,pessoal_ocupado_total,253.0,253
+3302007,Itaguaí,2022,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_total,280.0,280
+3302007,Itaguaí,2022,117666,L Atividades imobiliárias,pessoal_ocupado_total,172.0,172
+3302007,Itaguaí,2022,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_total,1185.0,1185
+3302007,Itaguaí,2022,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_total,2399.0,2399
+3302007,Itaguaí,2022,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_total,7158.0,7158
+3302007,Itaguaí,2022,117788,P Educação,pessoal_ocupado_total,1276.0,1276
+3302007,Itaguaí,2022,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_total,718.0,718
+3302007,Itaguaí,2022,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_total,218.0,218
+3302007,Itaguaí,2022,117861,S Outras atividades de serviços,pessoal_ocupado_total,550.0,550
+3302007,Itaguaí,2022,117888,T Serviços domésticos,pessoal_ocupado_total,,-
+3302007,Itaguaí,2022,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_total,,-
+3302007,Itaguaí,2023,117897,Total,pessoal_ocupado_total,36202.0,36202
+3302007,Itaguaí,2023,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_total,49.0,49
+3302007,Itaguaí,2023,116880,B Indústrias extrativas,pessoal_ocupado_total,190.0,190
+3302007,Itaguaí,2023,116910,C Indústrias de transformação,pessoal_ocupado_total,3685.0,3685
+3302007,Itaguaí,2023,117296,D Eletricidade e gás,pessoal_ocupado_total,121.0,121
+3302007,Itaguaí,2023,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_total,341.0,341
+3302007,Itaguaí,2023,117329,F Construção,pessoal_ocupado_total,3475.0,3475
+3302007,Itaguaí,2023,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_total,6133.0,6133
+3302007,Itaguaí,2023,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_total,3925.0,3925
+3302007,Itaguaí,2023,117543,I Alojamento e alimentação,pessoal_ocupado_total,1997.0,1997
+3302007,Itaguaí,2023,117555,J Informação e comunicação,pessoal_ocupado_total,293.0,293
+3302007,Itaguaí,2023,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_total,298.0,298
+3302007,Itaguaí,2023,117666,L Atividades imobiliárias,pessoal_ocupado_total,174.0,174
+3302007,Itaguaí,2023,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_total,1210.0,1210
+3302007,Itaguaí,2023,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_total,2506.0,2506
+3302007,Itaguaí,2023,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_total,8966.0,8966
+3302007,Itaguaí,2023,117788,P Educação,pessoal_ocupado_total,1282.0,1282
+3302007,Itaguaí,2023,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_total,759.0,759
+3302007,Itaguaí,2023,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_total,248.0,248
+3302007,Itaguaí,2023,117861,S Outras atividades de serviços,pessoal_ocupado_total,550.0,550
+3302007,Itaguaí,2023,117888,T Serviços domésticos,pessoal_ocupado_total,,-
+3302007,Itaguaí,2023,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_total,,-
+3302007,Itaguaí,2022,117897,Total,pessoal_ocupado_assalariado,28624.0,28624
+3302007,Itaguaí,2022,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_assalariado,41.0,41
+3302007,Itaguaí,2022,116880,B Indústrias extrativas,pessoal_ocupado_assalariado,322.0,322
+3302007,Itaguaí,2022,116910,C Indústrias de transformação,pessoal_ocupado_assalariado,3533.0,3533
+3302007,Itaguaí,2022,117296,D Eletricidade e gás,pessoal_ocupado_assalariado,105.0,105
+3302007,Itaguaí,2022,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_assalariado,203.0,203
+3302007,Itaguaí,2022,117329,F Construção,pessoal_ocupado_assalariado,2533.0,2533
+3302007,Itaguaí,2022,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_assalariado,4635.0,4635
+3302007,Itaguaí,2022,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_assalariado,3338.0,3338
+3302007,Itaguaí,2022,117543,I Alojamento e alimentação,pessoal_ocupado_assalariado,1257.0,1257
+3302007,Itaguaí,2022,117555,J Informação e comunicação,pessoal_ocupado_assalariado,204.0,204
+3302007,Itaguaí,2022,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_assalariado,213.0,213
+3302007,Itaguaí,2022,117666,L Atividades imobiliárias,pessoal_ocupado_assalariado,73.0,73
+3302007,Itaguaí,2022,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_assalariado,988.0,988
+3302007,Itaguaí,2022,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_assalariado,2155.0,2155
+3302007,Itaguaí,2022,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_assalariado,7152.0,7152
+3302007,Itaguaí,2022,117788,P Educação,pessoal_ocupado_assalariado,1103.0,1103
+3302007,Itaguaí,2022,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_assalariado,505.0,505
+3302007,Itaguaí,2022,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_assalariado,141.0,141
+3302007,Itaguaí,2022,117861,S Outras atividades de serviços,pessoal_ocupado_assalariado,123.0,123
+3302007,Itaguaí,2022,117888,T Serviços domésticos,pessoal_ocupado_assalariado,,-
+3302007,Itaguaí,2022,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_assalariado,,-
+3302007,Itaguaí,2023,117897,Total,pessoal_ocupado_assalariado,31939.0,31939
+3302007,Itaguaí,2023,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_assalariado,25.0,25
+3302007,Itaguaí,2023,116880,B Indústrias extrativas,pessoal_ocupado_assalariado,151.0,151
+3302007,Itaguaí,2023,116910,C Indústrias de transformação,pessoal_ocupado_assalariado,3487.0,3487
+3302007,Itaguaí,2023,117296,D Eletricidade e gás,pessoal_ocupado_assalariado,116.0,116
+3302007,Itaguaí,2023,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_assalariado,313.0,313
+3302007,Itaguaí,2023,117329,F Construção,pessoal_ocupado_assalariado,3189.0,3189
+3302007,Itaguaí,2023,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_assalariado,4637.0,4637
+3302007,Itaguaí,2023,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_assalariado,3738.0,3738
+3302007,Itaguaí,2023,117543,I Alojamento e alimentação,pessoal_ocupado_assalariado,1682.0,1682
+3302007,Itaguaí,2023,117555,J Informação e comunicação,pessoal_ocupado_assalariado,239.0,239
+3302007,Itaguaí,2023,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_assalariado,230.0,230
+3302007,Itaguaí,2023,117666,L Atividades imobiliárias,pessoal_ocupado_assalariado,73.0,73
+3302007,Itaguaí,2023,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_assalariado,1000.0,1000
+3302007,Itaguaí,2023,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_assalariado,2250.0,2250
+3302007,Itaguaí,2023,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_assalariado,8961.0,8961
+3302007,Itaguaí,2023,117788,P Educação,pessoal_ocupado_assalariado,1057.0,1057
+3302007,Itaguaí,2023,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_assalariado,519.0,519
+3302007,Itaguaí,2023,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_assalariado,159.0,159
+3302007,Itaguaí,2023,117861,S Outras atividades de serviços,pessoal_ocupado_assalariado,113.0,113
+3302007,Itaguaí,2023,117888,T Serviços domésticos,pessoal_ocupado_assalariado,,-
+3302007,Itaguaí,2023,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_assalariado,,-
+3302270,Japeri,2022,117897,Total,unidades_locais,1416.0,1416
+3302270,Japeri,2022,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",unidades_locais,2.0,2
+3302270,Japeri,2022,116880,B Indústrias extrativas,unidades_locais,9.0,9
+3302270,Japeri,2022,116910,C Indústrias de transformação,unidades_locais,100.0,100
+3302270,Japeri,2022,117296,D Eletricidade e gás,unidades_locais,6.0,6
+3302270,Japeri,2022,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",unidades_locais,9.0,9
+3302270,Japeri,2022,117329,F Construção,unidades_locais,115.0,115
+3302270,Japeri,2022,117363,G Comércio; reparação de veículos automotores e motocicletas,unidades_locais,441.0,441
+3302270,Japeri,2022,117484,"H Transporte, armazenagem e correio",unidades_locais,65.0,65
+3302270,Japeri,2022,117543,I Alojamento e alimentação,unidades_locais,61.0,61
+3302270,Japeri,2022,117555,J Informação e comunicação,unidades_locais,24.0,24
+3302270,Japeri,2022,117608,"K Atividades financeiras, de seguros e serviços relacionados",unidades_locais,9.0,9
+3302270,Japeri,2022,117666,L Atividades imobiliárias,unidades_locais,2.0,2
+3302270,Japeri,2022,117673,"M Atividades profissionais, científicas e técnicas",unidades_locais,44.0,44
+3302270,Japeri,2022,117714,N Atividades administrativas e serviços complementares,unidades_locais,56.0,56
+3302270,Japeri,2022,117774,"O Administração pública, defesa e seguridade social",unidades_locais,14.0,14
+3302270,Japeri,2022,117788,P Educação,unidades_locais,83.0,83
+3302270,Japeri,2022,117810,Q Saúde humana e serviços sociais,unidades_locais,57.0,57
+3302270,Japeri,2022,117838,"R Artes, cultura, esporte e recreação",unidades_locais,19.0,19
+3302270,Japeri,2022,117861,S Outras atividades de serviços,unidades_locais,300.0,300
+3302270,Japeri,2022,117888,T Serviços domésticos,unidades_locais,,-
+3302270,Japeri,2022,117892,U Organismos internacionais e outras instituições extraterritoriais,unidades_locais,,-
+3302270,Japeri,2023,117897,Total,unidades_locais,1458.0,1458
+3302270,Japeri,2023,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",unidades_locais,2.0,2
+3302270,Japeri,2023,116880,B Indústrias extrativas,unidades_locais,10.0,10
+3302270,Japeri,2023,116910,C Indústrias de transformação,unidades_locais,99.0,99
+3302270,Japeri,2023,117296,D Eletricidade e gás,unidades_locais,6.0,6
+3302270,Japeri,2023,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",unidades_locais,9.0,9
+3302270,Japeri,2023,117329,F Construção,unidades_locais,134.0,134
+3302270,Japeri,2023,117363,G Comércio; reparação de veículos automotores e motocicletas,unidades_locais,430.0,430
+3302270,Japeri,2023,117484,"H Transporte, armazenagem e correio",unidades_locais,62.0,62
+3302270,Japeri,2023,117543,I Alojamento e alimentação,unidades_locais,68.0,68
+3302270,Japeri,2023,117555,J Informação e comunicação,unidades_locais,23.0,23
+3302270,Japeri,2023,117608,"K Atividades financeiras, de seguros e serviços relacionados",unidades_locais,12.0,12
+3302270,Japeri,2023,117666,L Atividades imobiliárias,unidades_locais,4.0,4
+3302270,Japeri,2023,117673,"M Atividades profissionais, científicas e técnicas",unidades_locais,43.0,43
+3302270,Japeri,2023,117714,N Atividades administrativas e serviços complementares,unidades_locais,54.0,54
+3302270,Japeri,2023,117774,"O Administração pública, defesa e seguridade social",unidades_locais,17.0,17
+3302270,Japeri,2023,117788,P Educação,unidades_locais,90.0,90
+3302270,Japeri,2023,117810,Q Saúde humana e serviços sociais,unidades_locais,57.0,57
+3302270,Japeri,2023,117838,"R Artes, cultura, esporte e recreação",unidades_locais,23.0,23
+3302270,Japeri,2023,117861,S Outras atividades de serviços,unidades_locais,315.0,315
+3302270,Japeri,2023,117888,T Serviços domésticos,unidades_locais,,-
+3302270,Japeri,2023,117892,U Organismos internacionais e outras instituições extraterritoriais,unidades_locais,,-
+3302270,Japeri,2022,117897,Total,pessoal_ocupado_total,11325.0,11325
+3302270,Japeri,2022,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_total,,X
+3302270,Japeri,2022,116880,B Indústrias extrativas,pessoal_ocupado_total,53.0,53
+3302270,Japeri,2022,116910,C Indústrias de transformação,pessoal_ocupado_total,2040.0,2040
+3302270,Japeri,2022,117296,D Eletricidade e gás,pessoal_ocupado_total,1.0,1
+3302270,Japeri,2022,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_total,210.0,210
+3302270,Japeri,2022,117329,F Construção,pessoal_ocupado_total,446.0,446
+3302270,Japeri,2022,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_total,2026.0,2026
+3302270,Japeri,2022,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_total,1784.0,1784
+3302270,Japeri,2022,117543,I Alojamento e alimentação,pessoal_ocupado_total,207.0,207
+3302270,Japeri,2022,117555,J Informação e comunicação,pessoal_ocupado_total,79.0,79
+3302270,Japeri,2022,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_total,45.0,45
+3302270,Japeri,2022,117666,L Atividades imobiliárias,pessoal_ocupado_total,,X
+3302270,Japeri,2022,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_total,103.0,103
+3302270,Japeri,2022,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_total,146.0,146
+3302270,Japeri,2022,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_total,2258.0,2258
+3302270,Japeri,2022,117788,P Educação,pessoal_ocupado_total,384.0,384
+3302270,Japeri,2022,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_total,1154.0,1154
+3302270,Japeri,2022,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_total,64.0,64
+3302270,Japeri,2022,117861,S Outras atividades de serviços,pessoal_ocupado_total,321.0,321
+3302270,Japeri,2022,117888,T Serviços domésticos,pessoal_ocupado_total,,-
+3302270,Japeri,2022,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_total,,-
+3302270,Japeri,2023,117897,Total,pessoal_ocupado_total,11075.0,11075
+3302270,Japeri,2023,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_total,,X
+3302270,Japeri,2023,116880,B Indústrias extrativas,pessoal_ocupado_total,65.0,65
+3302270,Japeri,2023,116910,C Indústrias de transformação,pessoal_ocupado_total,2222.0,2222
+3302270,Japeri,2023,117296,D Eletricidade e gás,pessoal_ocupado_total,,X
+3302270,Japeri,2023,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_total,260.0,260
+3302270,Japeri,2023,117329,F Construção,pessoal_ocupado_total,506.0,506
+3302270,Japeri,2023,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_total,1815.0,1815
+3302270,Japeri,2023,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_total,1480.0,1480
+3302270,Japeri,2023,117543,I Alojamento e alimentação,pessoal_ocupado_total,215.0,215
+3302270,Japeri,2023,117555,J Informação e comunicação,pessoal_ocupado_total,113.0,113
+3302270,Japeri,2023,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_total,30.0,30
+3302270,Japeri,2023,117666,L Atividades imobiliárias,pessoal_ocupado_total,7.0,7
+3302270,Japeri,2023,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_total,119.0,119
+3302270,Japeri,2023,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_total,142.0,142
+3302270,Japeri,2023,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_total,2109.0,2109
+3302270,Japeri,2023,117788,P Educação,pessoal_ocupado_total,435.0,435
+3302270,Japeri,2023,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_total,1180.0,1180
+3302270,Japeri,2023,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_total,69.0,69
+3302270,Japeri,2023,117861,S Outras atividades de serviços,pessoal_ocupado_total,304.0,304
+3302270,Japeri,2023,117888,T Serviços domésticos,pessoal_ocupado_total,,-
+3302270,Japeri,2023,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_total,,-
+3302270,Japeri,2022,117897,Total,pessoal_ocupado_assalariado,9712.0,9712
+3302270,Japeri,2022,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_assalariado,,X
+3302270,Japeri,2022,116880,B Indústrias extrativas,pessoal_ocupado_assalariado,40.0,40
+3302270,Japeri,2022,116910,C Indústrias de transformação,pessoal_ocupado_assalariado,1920.0,1920
+3302270,Japeri,2022,117296,D Eletricidade e gás,pessoal_ocupado_assalariado,,-
+3302270,Japeri,2022,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_assalariado,193.0,193
+3302270,Japeri,2022,117329,F Construção,pessoal_ocupado_assalariado,287.0,287
+3302270,Japeri,2022,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_assalariado,1468.0,1468
+3302270,Japeri,2022,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_assalariado,1712.0,1712
+3302270,Japeri,2022,117543,I Alojamento e alimentação,pessoal_ocupado_assalariado,136.0,136
+3302270,Japeri,2022,117555,J Informação e comunicação,pessoal_ocupado_assalariado,45.0,45
+3302270,Japeri,2022,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_assalariado,38.0,38
+3302270,Japeri,2022,117666,L Atividades imobiliárias,pessoal_ocupado_assalariado,,X
+3302270,Japeri,2022,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_assalariado,45.0,45
+3302270,Japeri,2022,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_assalariado,80.0,80
+3302270,Japeri,2022,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_assalariado,2258.0,2258
+3302270,Japeri,2022,117788,P Educação,pessoal_ocupado_assalariado,312.0,312
+3302270,Japeri,2022,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_assalariado,1083.0,1083
+3302270,Japeri,2022,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_assalariado,36.0,36
+3302270,Japeri,2022,117861,S Outras atividades de serviços,pessoal_ocupado_assalariado,58.0,58
+3302270,Japeri,2022,117888,T Serviços domésticos,pessoal_ocupado_assalariado,,-
+3302270,Japeri,2022,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_assalariado,,-
+3302270,Japeri,2023,117897,Total,pessoal_ocupado_assalariado,9403.0,9403
+3302270,Japeri,2023,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_assalariado,,X
+3302270,Japeri,2023,116880,B Indústrias extrativas,pessoal_ocupado_assalariado,47.0,47
+3302270,Japeri,2023,116910,C Indústrias de transformação,pessoal_ocupado_assalariado,2107.0,2107
+3302270,Japeri,2023,117296,D Eletricidade e gás,pessoal_ocupado_assalariado,,X
+3302270,Japeri,2023,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_assalariado,247.0,247
+3302270,Japeri,2023,117329,F Construção,pessoal_ocupado_assalariado,329.0,329
+3302270,Japeri,2023,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_assalariado,1277.0,1277
+3302270,Japeri,2023,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_assalariado,1410.0,1410
+3302270,Japeri,2023,117543,I Alojamento e alimentação,pessoal_ocupado_assalariado,136.0,136
+3302270,Japeri,2023,117555,J Informação e comunicação,pessoal_ocupado_assalariado,81.0,81
+3302270,Japeri,2023,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_assalariado,20.0,20
+3302270,Japeri,2023,117666,L Atividades imobiliárias,pessoal_ocupado_assalariado,2.0,2
+3302270,Japeri,2023,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_assalariado,60.0,60
+3302270,Japeri,2023,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_assalariado,71.0,71
+3302270,Japeri,2023,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_assalariado,2109.0,2109
+3302270,Japeri,2023,117788,P Educação,pessoal_ocupado_assalariado,328.0,328
+3302270,Japeri,2023,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_assalariado,1107.0,1107
+3302270,Japeri,2023,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_assalariado,35.0,35
+3302270,Japeri,2023,117861,S Outras atividades de serviços,pessoal_ocupado_assalariado,37.0,37
+3302270,Japeri,2023,117888,T Serviços domésticos,pessoal_ocupado_assalariado,,-
+3302270,Japeri,2023,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_assalariado,,-
+3302502,Magé,2022,117897,Total,unidades_locais,5569.0,5569
+3302502,Magé,2022,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",unidades_locais,21.0,21
+3302502,Magé,2022,116880,B Indústrias extrativas,unidades_locais,29.0,29
+3302502,Magé,2022,116910,C Indústrias de transformação,unidades_locais,297.0,297
+3302502,Magé,2022,117296,D Eletricidade e gás,unidades_locais,6.0,6
+3302502,Magé,2022,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",unidades_locais,19.0,19
+3302502,Magé,2022,117329,F Construção,unidades_locais,343.0,343
+3302502,Magé,2022,117363,G Comércio; reparação de veículos automotores e motocicletas,unidades_locais,2046.0,2046
+3302502,Magé,2022,117484,"H Transporte, armazenagem e correio",unidades_locais,197.0,197
+3302502,Magé,2022,117543,I Alojamento e alimentação,unidades_locais,271.0,271
+3302502,Magé,2022,117555,J Informação e comunicação,unidades_locais,378.0,378
+3302502,Magé,2022,117608,"K Atividades financeiras, de seguros e serviços relacionados",unidades_locais,60.0,60
+3302502,Magé,2022,117666,L Atividades imobiliárias,unidades_locais,56.0,56
+3302502,Magé,2022,117673,"M Atividades profissionais, científicas e técnicas",unidades_locais,216.0,216
+3302502,Magé,2022,117714,N Atividades administrativas e serviços complementares,unidades_locais,274.0,274
+3302502,Magé,2022,117774,"O Administração pública, defesa e seguridade social",unidades_locais,24.0,24
+3302502,Magé,2022,117788,P Educação,unidades_locais,271.0,271
+3302502,Magé,2022,117810,Q Saúde humana e serviços sociais,unidades_locais,224.0,224
+3302502,Magé,2022,117838,"R Artes, cultura, esporte e recreação",unidades_locais,96.0,96
+3302502,Magé,2022,117861,S Outras atividades de serviços,unidades_locais,741.0,741
+3302502,Magé,2022,117888,T Serviços domésticos,unidades_locais,,-
+3302502,Magé,2022,117892,U Organismos internacionais e outras instituições extraterritoriais,unidades_locais,,-
+3302502,Magé,2023,117897,Total,unidades_locais,5831.0,5831
+3302502,Magé,2023,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",unidades_locais,19.0,19
+3302502,Magé,2023,116880,B Indústrias extrativas,unidades_locais,29.0,29
+3302502,Magé,2023,116910,C Indústrias de transformação,unidades_locais,309.0,309
+3302502,Magé,2023,117296,D Eletricidade e gás,unidades_locais,6.0,6
+3302502,Magé,2023,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",unidades_locais,21.0,21
+3302502,Magé,2023,117329,F Construção,unidades_locais,369.0,369
+3302502,Magé,2023,117363,G Comércio; reparação de veículos automotores e motocicletas,unidades_locais,2143.0,2143
+3302502,Magé,2023,117484,"H Transporte, armazenagem e correio",unidades_locais,191.0,191
+3302502,Magé,2023,117543,I Alojamento e alimentação,unidades_locais,279.0,279
+3302502,Magé,2023,117555,J Informação e comunicação,unidades_locais,394.0,394
+3302502,Magé,2023,117608,"K Atividades financeiras, de seguros e serviços relacionados",unidades_locais,57.0,57
+3302502,Magé,2023,117666,L Atividades imobiliárias,unidades_locais,61.0,61
+3302502,Magé,2023,117673,"M Atividades profissionais, científicas e técnicas",unidades_locais,243.0,243
+3302502,Magé,2023,117714,N Atividades administrativas e serviços complementares,unidades_locais,290.0,290
+3302502,Magé,2023,117774,"O Administração pública, defesa e seguridade social",unidades_locais,26.0,26
+3302502,Magé,2023,117788,P Educação,unidades_locais,259.0,259
+3302502,Magé,2023,117810,Q Saúde humana e serviços sociais,unidades_locais,252.0,252
+3302502,Magé,2023,117838,"R Artes, cultura, esporte e recreação",unidades_locais,104.0,104
+3302502,Magé,2023,117861,S Outras atividades de serviços,unidades_locais,779.0,779
+3302502,Magé,2023,117888,T Serviços domésticos,unidades_locais,,-
+3302502,Magé,2023,117892,U Organismos internacionais e outras instituições extraterritoriais,unidades_locais,,-
+3302502,Magé,2022,117897,Total,pessoal_ocupado_total,36358.0,36358
+3302502,Magé,2022,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_total,42.0,42
+3302502,Magé,2022,116880,B Indústrias extrativas,pessoal_ocupado_total,226.0,226
+3302502,Magé,2022,116910,C Indústrias de transformação,pessoal_ocupado_total,2189.0,2189
+3302502,Magé,2022,117296,D Eletricidade e gás,pessoal_ocupado_total,31.0,31
+3302502,Magé,2022,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_total,144.0,144
+3302502,Magé,2022,117329,F Construção,pessoal_ocupado_total,2489.0,2489
+3302502,Magé,2022,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_total,8603.0,8603
+3302502,Magé,2022,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_total,1130.0,1130
+3302502,Magé,2022,117543,I Alojamento e alimentação,pessoal_ocupado_total,1104.0,1104
+3302502,Magé,2022,117555,J Informação e comunicação,pessoal_ocupado_total,967.0,967
+3302502,Magé,2022,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_total,305.0,305
+3302502,Magé,2022,117666,L Atividades imobiliárias,pessoal_ocupado_total,129.0,129
+3302502,Magé,2022,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_total,607.0,607
+3302502,Magé,2022,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_total,1738.0,1738
+3302502,Magé,2022,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_total,13280.0,13280
+3302502,Magé,2022,117788,P Educação,pessoal_ocupado_total,1375.0,1375
+3302502,Magé,2022,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_total,904.0,904
+3302502,Magé,2022,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_total,238.0,238
+3302502,Magé,2022,117861,S Outras atividades de serviços,pessoal_ocupado_total,857.0,857
+3302502,Magé,2022,117888,T Serviços domésticos,pessoal_ocupado_total,,-
+3302502,Magé,2022,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_total,,-
+3302502,Magé,2023,117897,Total,pessoal_ocupado_total,39695.0,39695
+3302502,Magé,2023,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_total,44.0,44
+3302502,Magé,2023,116880,B Indústrias extrativas,pessoal_ocupado_total,220.0,220
+3302502,Magé,2023,116910,C Indústrias de transformação,pessoal_ocupado_total,2514.0,2514
+3302502,Magé,2023,117296,D Eletricidade e gás,pessoal_ocupado_total,29.0,29
+3302502,Magé,2023,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_total,156.0,156
+3302502,Magé,2023,117329,F Construção,pessoal_ocupado_total,2701.0,2701
+3302502,Magé,2023,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_total,9059.0,9059
+3302502,Magé,2023,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_total,1464.0,1464
+3302502,Magé,2023,117543,I Alojamento e alimentação,pessoal_ocupado_total,1101.0,1101
+3302502,Magé,2023,117555,J Informação e comunicação,pessoal_ocupado_total,1057.0,1057
+3302502,Magé,2023,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_total,295.0,295
+3302502,Magé,2023,117666,L Atividades imobiliárias,pessoal_ocupado_total,152.0,152
+3302502,Magé,2023,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_total,608.0,608
+3302502,Magé,2023,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_total,1806.0,1806
+3302502,Magé,2023,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_total,14909.0,14909
+3302502,Magé,2023,117788,P Educação,pessoal_ocupado_total,1426.0,1426
+3302502,Magé,2023,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_total,938.0,938
+3302502,Magé,2023,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_total,280.0,280
+3302502,Magé,2023,117861,S Outras atividades de serviços,pessoal_ocupado_total,936.0,936
+3302502,Magé,2023,117888,T Serviços domésticos,pessoal_ocupado_total,,-
+3302502,Magé,2023,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_total,,-
+3302502,Magé,2022,117897,Total,pessoal_ocupado_assalariado,29509.0,29509
+3302502,Magé,2022,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_assalariado,15.0,15
+3302502,Magé,2022,116880,B Indústrias extrativas,pessoal_ocupado_assalariado,182.0,182
+3302502,Magé,2022,116910,C Indústrias de transformação,pessoal_ocupado_assalariado,1805.0,1805
+3302502,Magé,2022,117296,D Eletricidade e gás,pessoal_ocupado_assalariado,30.0,30
+3302502,Magé,2022,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_assalariado,119.0,119
+3302502,Magé,2022,117329,F Construção,pessoal_ocupado_assalariado,2040.0,2040
+3302502,Magé,2022,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_assalariado,6015.0,6015
+3302502,Magé,2022,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_assalariado,896.0,896
+3302502,Magé,2022,117543,I Alojamento e alimentação,pessoal_ocupado_assalariado,763.0,763
+3302502,Magé,2022,117555,J Informação e comunicação,pessoal_ocupado_assalariado,315.0,315
+3302502,Magé,2022,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_assalariado,220.0,220
+3302502,Magé,2022,117666,L Atividades imobiliárias,pessoal_ocupado_assalariado,24.0,24
+3302502,Magé,2022,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_assalariado,348.0,348
+3302502,Magé,2022,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_assalariado,1409.0,1409
+3302502,Magé,2022,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_assalariado,13279.0,13279
+3302502,Magé,2022,117788,P Educação,pessoal_ocupado_assalariado,1149.0,1149
+3302502,Magé,2022,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_assalariado,598.0,598
+3302502,Magé,2022,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_assalariado,108.0,108
+3302502,Magé,2022,117861,S Outras atividades de serviços,pessoal_ocupado_assalariado,194.0,194
+3302502,Magé,2022,117888,T Serviços domésticos,pessoal_ocupado_assalariado,,-
+3302502,Magé,2022,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_assalariado,,-
+3302502,Magé,2023,117897,Total,pessoal_ocupado_assalariado,32589.0,32589
+3302502,Magé,2023,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_assalariado,21.0,21
+3302502,Magé,2023,116880,B Indústrias extrativas,pessoal_ocupado_assalariado,180.0,180
+3302502,Magé,2023,116910,C Indústrias de transformação,pessoal_ocupado_assalariado,2124.0,2124
+3302502,Magé,2023,117296,D Eletricidade e gás,pessoal_ocupado_assalariado,28.0,28
+3302502,Magé,2023,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_assalariado,131.0,131
+3302502,Magé,2023,117329,F Construção,pessoal_ocupado_assalariado,2234.0,2234
+3302502,Magé,2023,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_assalariado,6420.0,6420
+3302502,Magé,2023,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_assalariado,1238.0,1238
+3302502,Magé,2023,117543,I Alojamento e alimentação,pessoal_ocupado_assalariado,759.0,759
+3302502,Magé,2023,117555,J Informação e comunicação,pessoal_ocupado_assalariado,377.0,377
+3302502,Magé,2023,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_assalariado,216.0,216
+3302502,Magé,2023,117666,L Atividades imobiliárias,pessoal_ocupado_assalariado,31.0,31
+3302502,Magé,2023,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_assalariado,306.0,306
+3302502,Magé,2023,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_assalariado,1456.0,1456
+3302502,Magé,2023,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_assalariado,14908.0,14908
+3302502,Magé,2023,117788,P Educação,pessoal_ocupado_assalariado,1186.0,1186
+3302502,Magé,2023,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_assalariado,592.0,592
+3302502,Magé,2023,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_assalariado,146.0,146
+3302502,Magé,2023,117861,S Outras atividades de serviços,pessoal_ocupado_assalariado,236.0,236
+3302502,Magé,2023,117888,T Serviços domésticos,pessoal_ocupado_assalariado,,-
+3302502,Magé,2023,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_assalariado,,-
+3302858,Mesquita,2022,117897,Total,unidades_locais,2974.0,2974
+3302858,Mesquita,2022,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",unidades_locais,2.0,2
+3302858,Mesquita,2022,116880,B Indústrias extrativas,unidades_locais,1.0,1
+3302858,Mesquita,2022,116910,C Indústrias de transformação,unidades_locais,190.0,190
+3302858,Mesquita,2022,117296,D Eletricidade e gás,unidades_locais,2.0,2
+3302858,Mesquita,2022,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",unidades_locais,16.0,16
+3302858,Mesquita,2022,117329,F Construção,unidades_locais,167.0,167
+3302858,Mesquita,2022,117363,G Comércio; reparação de veículos automotores e motocicletas,unidades_locais,1069.0,1069
+3302858,Mesquita,2022,117484,"H Transporte, armazenagem e correio",unidades_locais,95.0,95
+3302858,Mesquita,2022,117543,I Alojamento e alimentação,unidades_locais,157.0,157
+3302858,Mesquita,2022,117555,J Informação e comunicação,unidades_locais,71.0,71
+3302858,Mesquita,2022,117608,"K Atividades financeiras, de seguros e serviços relacionados",unidades_locais,46.0,46
+3302858,Mesquita,2022,117666,L Atividades imobiliárias,unidades_locais,25.0,25
+3302858,Mesquita,2022,117673,"M Atividades profissionais, científicas e técnicas",unidades_locais,129.0,129
+3302858,Mesquita,2022,117714,N Atividades administrativas e serviços complementares,unidades_locais,213.0,213
+3302858,Mesquita,2022,117774,"O Administração pública, defesa e seguridade social",unidades_locais,16.0,16
+3302858,Mesquita,2022,117788,P Educação,unidades_locais,169.0,169
+3302858,Mesquita,2022,117810,Q Saúde humana e serviços sociais,unidades_locais,127.0,127
+3302858,Mesquita,2022,117838,"R Artes, cultura, esporte e recreação",unidades_locais,54.0,54
+3302858,Mesquita,2022,117861,S Outras atividades de serviços,unidades_locais,425.0,425
+3302858,Mesquita,2022,117888,T Serviços domésticos,unidades_locais,,-
+3302858,Mesquita,2022,117892,U Organismos internacionais e outras instituições extraterritoriais,unidades_locais,,-
+3302858,Mesquita,2023,117897,Total,unidades_locais,3074.0,3074
+3302858,Mesquita,2023,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",unidades_locais,2.0,2
+3302858,Mesquita,2023,116880,B Indústrias extrativas,unidades_locais,1.0,1
+3302858,Mesquita,2023,116910,C Indústrias de transformação,unidades_locais,202.0,202
+3302858,Mesquita,2023,117296,D Eletricidade e gás,unidades_locais,2.0,2
+3302858,Mesquita,2023,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",unidades_locais,17.0,17
+3302858,Mesquita,2023,117329,F Construção,unidades_locais,171.0,171
+3302858,Mesquita,2023,117363,G Comércio; reparação de veículos automotores e motocicletas,unidades_locais,1096.0,1096
+3302858,Mesquita,2023,117484,"H Transporte, armazenagem e correio",unidades_locais,96.0,96
+3302858,Mesquita,2023,117543,I Alojamento e alimentação,unidades_locais,152.0,152
+3302858,Mesquita,2023,117555,J Informação e comunicação,unidades_locais,80.0,80
+3302858,Mesquita,2023,117608,"K Atividades financeiras, de seguros e serviços relacionados",unidades_locais,54.0,54
+3302858,Mesquita,2023,117666,L Atividades imobiliárias,unidades_locais,27.0,27
+3302858,Mesquita,2023,117673,"M Atividades profissionais, científicas e técnicas",unidades_locais,136.0,136
+3302858,Mesquita,2023,117714,N Atividades administrativas e serviços complementares,unidades_locais,212.0,212
+3302858,Mesquita,2023,117774,"O Administração pública, defesa e seguridade social",unidades_locais,17.0,17
+3302858,Mesquita,2023,117788,P Educação,unidades_locais,170.0,170
+3302858,Mesquita,2023,117810,Q Saúde humana e serviços sociais,unidades_locais,136.0,136
+3302858,Mesquita,2023,117838,"R Artes, cultura, esporte e recreação",unidades_locais,59.0,59
+3302858,Mesquita,2023,117861,S Outras atividades de serviços,unidades_locais,444.0,444
+3302858,Mesquita,2023,117888,T Serviços domésticos,unidades_locais,,-
+3302858,Mesquita,2023,117892,U Organismos internacionais e outras instituições extraterritoriais,unidades_locais,,-
+3302858,Mesquita,2022,117897,Total,pessoal_ocupado_total,19200.0,19200
+3302858,Mesquita,2022,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_total,,X
+3302858,Mesquita,2022,116880,B Indústrias extrativas,pessoal_ocupado_total,,X
+3302858,Mesquita,2022,116910,C Indústrias de transformação,pessoal_ocupado_total,1097.0,1097
+3302858,Mesquita,2022,117296,D Eletricidade e gás,pessoal_ocupado_total,,X
+3302858,Mesquita,2022,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_total,208.0,208
+3302858,Mesquita,2022,117329,F Construção,pessoal_ocupado_total,593.0,593
+3302858,Mesquita,2022,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_total,4824.0,4824
+3302858,Mesquita,2022,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_total,2080.0,2080
+3302858,Mesquita,2022,117543,I Alojamento e alimentação,pessoal_ocupado_total,761.0,761
+3302858,Mesquita,2022,117555,J Informação e comunicação,pessoal_ocupado_total,318.0,318
+3302858,Mesquita,2022,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_total,177.0,177
+3302858,Mesquita,2022,117666,L Atividades imobiliárias,pessoal_ocupado_total,60.0,60
+3302858,Mesquita,2022,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_total,361.0,361
+3302858,Mesquita,2022,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_total,3643.0,3643
+3302858,Mesquita,2022,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_total,2399.0,2399
+3302858,Mesquita,2022,117788,P Educação,pessoal_ocupado_total,1207.0,1207
+3302858,Mesquita,2022,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_total,504.0,504
+3302858,Mesquita,2022,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_total,262.0,262
+3302858,Mesquita,2022,117861,S Outras atividades de serviços,pessoal_ocupado_total,699.0,699
+3302858,Mesquita,2022,117888,T Serviços domésticos,pessoal_ocupado_total,,-
+3302858,Mesquita,2022,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_total,,-
+3302858,Mesquita,2023,117897,Total,pessoal_ocupado_total,22673.0,22673
+3302858,Mesquita,2023,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_total,,X
+3302858,Mesquita,2023,116880,B Indústrias extrativas,pessoal_ocupado_total,,X
+3302858,Mesquita,2023,116910,C Indústrias de transformação,pessoal_ocupado_total,1357.0,1357
+3302858,Mesquita,2023,117296,D Eletricidade e gás,pessoal_ocupado_total,,X
+3302858,Mesquita,2023,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_total,168.0,168
+3302858,Mesquita,2023,117329,F Construção,pessoal_ocupado_total,396.0,396
+3302858,Mesquita,2023,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_total,4795.0,4795
+3302858,Mesquita,2023,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_total,2275.0,2275
+3302858,Mesquita,2023,117543,I Alojamento e alimentação,pessoal_ocupado_total,830.0,830
+3302858,Mesquita,2023,117555,J Informação e comunicação,pessoal_ocupado_total,441.0,441
+3302858,Mesquita,2023,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_total,173.0,173
+3302858,Mesquita,2023,117666,L Atividades imobiliárias,pessoal_ocupado_total,72.0,72
+3302858,Mesquita,2023,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_total,431.0,431
+3302858,Mesquita,2023,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_total,5819.0,5819
+3302858,Mesquita,2023,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_total,2700.0,2700
+3302858,Mesquita,2023,117788,P Educação,pessoal_ocupado_total,1173.0,1173
+3302858,Mesquita,2023,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_total,1089.0,1089
+3302858,Mesquita,2023,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_total,258.0,258
+3302858,Mesquita,2023,117861,S Outras atividades de serviços,pessoal_ocupado_total,689.0,689
+3302858,Mesquita,2023,117888,T Serviços domésticos,pessoal_ocupado_total,,-
+3302858,Mesquita,2023,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_total,,-
+3302858,Mesquita,2022,117897,Total,pessoal_ocupado_assalariado,15384.0,15384
+3302858,Mesquita,2022,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_assalariado,,X
+3302858,Mesquita,2022,116880,B Indústrias extrativas,pessoal_ocupado_assalariado,,X
+3302858,Mesquita,2022,116910,C Indústrias de transformação,pessoal_ocupado_assalariado,828.0,828
+3302858,Mesquita,2022,117296,D Eletricidade e gás,pessoal_ocupado_assalariado,,X
+3302858,Mesquita,2022,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_assalariado,186.0,186
+3302858,Mesquita,2022,117329,F Construção,pessoal_ocupado_assalariado,347.0,347
+3302858,Mesquita,2022,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_assalariado,3400.0,3400
+3302858,Mesquita,2022,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_assalariado,1964.0,1964
+3302858,Mesquita,2022,117543,I Alojamento e alimentação,pessoal_ocupado_assalariado,564.0,564
+3302858,Mesquita,2022,117555,J Informação e comunicação,pessoal_ocupado_assalariado,223.0,223
+3302858,Mesquita,2022,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_assalariado,129.0,129
+3302858,Mesquita,2022,117666,L Atividades imobiliárias,pessoal_ocupado_assalariado,14.0,14
+3302858,Mesquita,2022,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_assalariado,196.0,196
+3302858,Mesquita,2022,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_assalariado,3416.0,3416
+3302858,Mesquita,2022,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_assalariado,2399.0,2399
+3302858,Mesquita,2022,117788,P Educação,pessoal_ocupado_assalariado,958.0,958
+3302858,Mesquita,2022,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_assalariado,314.0,314
+3302858,Mesquita,2022,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_assalariado,186.0,186
+3302858,Mesquita,2022,117861,S Outras atividades de serviços,pessoal_ocupado_assalariado,260.0,260
+3302858,Mesquita,2022,117888,T Serviços domésticos,pessoal_ocupado_assalariado,,-
+3302858,Mesquita,2022,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_assalariado,,-
+3302858,Mesquita,2023,117897,Total,pessoal_ocupado_assalariado,18830.0,18830
+3302858,Mesquita,2023,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_assalariado,,X
+3302858,Mesquita,2023,116880,B Indústrias extrativas,pessoal_ocupado_assalariado,,X
+3302858,Mesquita,2023,116910,C Indústrias de transformação,pessoal_ocupado_assalariado,1078.0,1078
+3302858,Mesquita,2023,117296,D Eletricidade e gás,pessoal_ocupado_assalariado,,X
+3302858,Mesquita,2023,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_assalariado,144.0,144
+3302858,Mesquita,2023,117329,F Construção,pessoal_ocupado_assalariado,156.0,156
+3302858,Mesquita,2023,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_assalariado,3363.0,3363
+3302858,Mesquita,2023,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_assalariado,2165.0,2165
+3302858,Mesquita,2023,117543,I Alojamento e alimentação,pessoal_ocupado_assalariado,640.0,640
+3302858,Mesquita,2023,117555,J Informação e comunicação,pessoal_ocupado_assalariado,335.0,335
+3302858,Mesquita,2023,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_assalariado,113.0,113
+3302858,Mesquita,2023,117666,L Atividades imobiliárias,pessoal_ocupado_assalariado,17.0,17
+3302858,Mesquita,2023,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_assalariado,263.0,263
+3302858,Mesquita,2023,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_assalariado,5594.0,5594
+3302858,Mesquita,2023,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_assalariado,2700.0,2700
+3302858,Mesquita,2023,117788,P Educação,pessoal_ocupado_assalariado,934.0,934
+3302858,Mesquita,2023,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_assalariado,892.0,892
+3302858,Mesquita,2023,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_assalariado,181.0,181
+3302858,Mesquita,2023,117861,S Outras atividades de serviços,pessoal_ocupado_assalariado,255.0,255
+3302858,Mesquita,2023,117888,T Serviços domésticos,pessoal_ocupado_assalariado,,-
+3302858,Mesquita,2023,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_assalariado,,-
+3303203,Nilópolis,2022,117897,Total,unidades_locais,4054.0,4054
+3303203,Nilópolis,2022,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",unidades_locais,2.0,2
+3303203,Nilópolis,2022,116880,B Indústrias extrativas,unidades_locais,1.0,1
+3303203,Nilópolis,2022,116910,C Indústrias de transformação,unidades_locais,197.0,197
+3303203,Nilópolis,2022,117296,D Eletricidade e gás,unidades_locais,3.0,3
+3303203,Nilópolis,2022,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",unidades_locais,11.0,11
+3303203,Nilópolis,2022,117329,F Construção,unidades_locais,230.0,230
+3303203,Nilópolis,2022,117363,G Comércio; reparação de veículos automotores e motocicletas,unidades_locais,1460.0,1460
+3303203,Nilópolis,2022,117484,"H Transporte, armazenagem e correio",unidades_locais,93.0,93
+3303203,Nilópolis,2022,117543,I Alojamento e alimentação,unidades_locais,254.0,254
+3303203,Nilópolis,2022,117555,J Informação e comunicação,unidades_locais,79.0,79
+3303203,Nilópolis,2022,117608,"K Atividades financeiras, de seguros e serviços relacionados",unidades_locais,53.0,53
+3303203,Nilópolis,2022,117666,L Atividades imobiliárias,unidades_locais,32.0,32
+3303203,Nilópolis,2022,117673,"M Atividades profissionais, científicas e técnicas",unidades_locais,236.0,236
+3303203,Nilópolis,2022,117714,N Atividades administrativas e serviços complementares,unidades_locais,322.0,322
+3303203,Nilópolis,2022,117774,"O Administração pública, defesa e seguridade social",unidades_locais,10.0,10
+3303203,Nilópolis,2022,117788,P Educação,unidades_locais,208.0,208
+3303203,Nilópolis,2022,117810,Q Saúde humana e serviços sociais,unidades_locais,274.0,274
+3303203,Nilópolis,2022,117838,"R Artes, cultura, esporte e recreação",unidades_locais,79.0,79
+3303203,Nilópolis,2022,117861,S Outras atividades de serviços,unidades_locais,510.0,510
+3303203,Nilópolis,2022,117888,T Serviços domésticos,unidades_locais,,-
+3303203,Nilópolis,2022,117892,U Organismos internacionais e outras instituições extraterritoriais,unidades_locais,,-
+3303203,Nilópolis,2023,117897,Total,unidades_locais,4466.0,4466
+3303203,Nilópolis,2023,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",unidades_locais,2.0,2
+3303203,Nilópolis,2023,116880,B Indústrias extrativas,unidades_locais,,-
+3303203,Nilópolis,2023,116910,C Indústrias de transformação,unidades_locais,196.0,196
+3303203,Nilópolis,2023,117296,D Eletricidade e gás,unidades_locais,3.0,3
+3303203,Nilópolis,2023,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",unidades_locais,8.0,8
+3303203,Nilópolis,2023,117329,F Construção,unidades_locais,237.0,237
+3303203,Nilópolis,2023,117363,G Comércio; reparação de veículos automotores e motocicletas,unidades_locais,1465.0,1465
+3303203,Nilópolis,2023,117484,"H Transporte, armazenagem e correio",unidades_locais,100.0,100
+3303203,Nilópolis,2023,117543,I Alojamento e alimentação,unidades_locais,255.0,255
+3303203,Nilópolis,2023,117555,J Informação e comunicação,unidades_locais,80.0,80
+3303203,Nilópolis,2023,117608,"K Atividades financeiras, de seguros e serviços relacionados",unidades_locais,58.0,58
+3303203,Nilópolis,2023,117666,L Atividades imobiliárias,unidades_locais,34.0,34
+3303203,Nilópolis,2023,117673,"M Atividades profissionais, científicas e técnicas",unidades_locais,252.0,252
+3303203,Nilópolis,2023,117714,N Atividades administrativas e serviços complementares,unidades_locais,311.0,311
+3303203,Nilópolis,2023,117774,"O Administração pública, defesa e seguridade social",unidades_locais,12.0,12
+3303203,Nilópolis,2023,117788,P Educação,unidades_locais,218.0,218
+3303203,Nilópolis,2023,117810,Q Saúde humana e serviços sociais,unidades_locais,631.0,631
+3303203,Nilópolis,2023,117838,"R Artes, cultura, esporte e recreação",unidades_locais,81.0,81
+3303203,Nilópolis,2023,117861,S Outras atividades de serviços,unidades_locais,523.0,523
+3303203,Nilópolis,2023,117888,T Serviços domésticos,unidades_locais,,-
+3303203,Nilópolis,2023,117892,U Organismos internacionais e outras instituições extraterritoriais,unidades_locais,,-
+3303203,Nilópolis,2022,117897,Total,pessoal_ocupado_total,22481.0,22481
+3303203,Nilópolis,2022,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_total,,X
+3303203,Nilópolis,2022,116880,B Indústrias extrativas,pessoal_ocupado_total,,X
+3303203,Nilópolis,2022,116910,C Indústrias de transformação,pessoal_ocupado_total,801.0,801
+3303203,Nilópolis,2022,117296,D Eletricidade e gás,pessoal_ocupado_total,36.0,36
+3303203,Nilópolis,2022,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_total,19.0,19
+3303203,Nilópolis,2022,117329,F Construção,pessoal_ocupado_total,823.0,823
+3303203,Nilópolis,2022,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_total,6634.0,6634
+3303203,Nilópolis,2022,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_total,707.0,707
+3303203,Nilópolis,2022,117543,I Alojamento e alimentação,pessoal_ocupado_total,1140.0,1140
+3303203,Nilópolis,2022,117555,J Informação e comunicação,pessoal_ocupado_total,168.0,168
+3303203,Nilópolis,2022,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_total,285.0,285
+3303203,Nilópolis,2022,117666,L Atividades imobiliárias,pessoal_ocupado_total,80.0,80
+3303203,Nilópolis,2022,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_total,447.0,447
+3303203,Nilópolis,2022,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_total,2838.0,2838
+3303203,Nilópolis,2022,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_total,2408.0,2408
+3303203,Nilópolis,2022,117788,P Educação,pessoal_ocupado_total,1645.0,1645
+3303203,Nilópolis,2022,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_total,3365.0,3365
+3303203,Nilópolis,2022,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_total,248.0,248
+3303203,Nilópolis,2022,117861,S Outras atividades de serviços,pessoal_ocupado_total,835.0,835
+3303203,Nilópolis,2022,117888,T Serviços domésticos,pessoal_ocupado_total,,-
+3303203,Nilópolis,2022,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_total,,-
+3303203,Nilópolis,2023,117897,Total,pessoal_ocupado_total,22518.0,22518
+3303203,Nilópolis,2023,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_total,,X
+3303203,Nilópolis,2023,116880,B Indústrias extrativas,pessoal_ocupado_total,,-
+3303203,Nilópolis,2023,116910,C Indústrias de transformação,pessoal_ocupado_total,874.0,874
+3303203,Nilópolis,2023,117296,D Eletricidade e gás,pessoal_ocupado_total,,X
+3303203,Nilópolis,2023,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_total,15.0,15
+3303203,Nilópolis,2023,117329,F Construção,pessoal_ocupado_total,833.0,833
+3303203,Nilópolis,2023,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_total,6210.0,6210
+3303203,Nilópolis,2023,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_total,708.0,708
+3303203,Nilópolis,2023,117543,I Alojamento e alimentação,pessoal_ocupado_total,1051.0,1051
+3303203,Nilópolis,2023,117555,J Informação e comunicação,pessoal_ocupado_total,165.0,165
+3303203,Nilópolis,2023,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_total,282.0,282
+3303203,Nilópolis,2023,117666,L Atividades imobiliárias,pessoal_ocupado_total,91.0,91
+3303203,Nilópolis,2023,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_total,463.0,463
+3303203,Nilópolis,2023,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_total,2962.0,2962
+3303203,Nilópolis,2023,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_total,2517.0,2517
+3303203,Nilópolis,2023,117788,P Educação,pessoal_ocupado_total,1755.0,1755
+3303203,Nilópolis,2023,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_total,3523.0,3523
+3303203,Nilópolis,2023,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_total,254.0,254
+3303203,Nilópolis,2023,117861,S Outras atividades de serviços,pessoal_ocupado_total,813.0,813
+3303203,Nilópolis,2023,117888,T Serviços domésticos,pessoal_ocupado_total,,-
+3303203,Nilópolis,2023,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_total,,-
+3303203,Nilópolis,2022,117897,Total,pessoal_ocupado_assalariado,17253.0,17253
+3303203,Nilópolis,2022,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_assalariado,,X
+3303203,Nilópolis,2022,116880,B Indústrias extrativas,pessoal_ocupado_assalariado,,X
+3303203,Nilópolis,2022,116910,C Indústrias de transformação,pessoal_ocupado_assalariado,521.0,521
+3303203,Nilópolis,2022,117296,D Eletricidade e gás,pessoal_ocupado_assalariado,35.0,35
+3303203,Nilópolis,2022,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_assalariado,4.0,4
+3303203,Nilópolis,2022,117329,F Construção,pessoal_ocupado_assalariado,503.0,503
+3303203,Nilópolis,2022,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_assalariado,4733.0,4733
+3303203,Nilópolis,2022,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_assalariado,584.0,584
+3303203,Nilópolis,2022,117543,I Alojamento e alimentação,pessoal_ocupado_assalariado,777.0,777
+3303203,Nilópolis,2022,117555,J Informação e comunicação,pessoal_ocupado_assalariado,64.0,64
+3303203,Nilópolis,2022,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_assalariado,214.0,214
+3303203,Nilópolis,2022,117666,L Atividades imobiliárias,pessoal_ocupado_assalariado,25.0,25
+3303203,Nilópolis,2022,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_assalariado,137.0,137
+3303203,Nilópolis,2022,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_assalariado,2470.0,2470
+3303203,Nilópolis,2022,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_assalariado,2408.0,2408
+3303203,Nilópolis,2022,117788,P Educação,pessoal_ocupado_assalariado,1377.0,1377
+3303203,Nilópolis,2022,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_assalariado,2955.0,2955
+3303203,Nilópolis,2022,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_assalariado,129.0,129
+3303203,Nilópolis,2022,117861,S Outras atividades de serviços,pessoal_ocupado_assalariado,317.0,317
+3303203,Nilópolis,2022,117888,T Serviços domésticos,pessoal_ocupado_assalariado,,-
+3303203,Nilópolis,2022,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_assalariado,,-
+3303203,Nilópolis,2023,117897,Total,pessoal_ocupado_assalariado,17135.0,17135
+3303203,Nilópolis,2023,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_assalariado,,X
+3303203,Nilópolis,2023,116880,B Indústrias extrativas,pessoal_ocupado_assalariado,,-
+3303203,Nilópolis,2023,116910,C Indústrias de transformação,pessoal_ocupado_assalariado,600.0,600
+3303203,Nilópolis,2023,117296,D Eletricidade e gás,pessoal_ocupado_assalariado,,X
+3303203,Nilópolis,2023,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_assalariado,5.0,5
+3303203,Nilópolis,2023,117329,F Construção,pessoal_ocupado_assalariado,490.0,490
+3303203,Nilópolis,2023,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_assalariado,4350.0,4350
+3303203,Nilópolis,2023,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_assalariado,584.0,584
+3303203,Nilópolis,2023,117543,I Alojamento e alimentação,pessoal_ocupado_assalariado,710.0,710
+3303203,Nilópolis,2023,117555,J Informação e comunicação,pessoal_ocupado_assalariado,57.0,57
+3303203,Nilópolis,2023,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_assalariado,209.0,209
+3303203,Nilópolis,2023,117666,L Atividades imobiliárias,pessoal_ocupado_assalariado,30.0,30
+3303203,Nilópolis,2023,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_assalariado,132.0,132
+3303203,Nilópolis,2023,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_assalariado,2612.0,2612
+3303203,Nilópolis,2023,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_assalariado,2516.0,2516
+3303203,Nilópolis,2023,117788,P Educação,pessoal_ocupado_assalariado,1481.0,1481
+3303203,Nilópolis,2023,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_assalariado,2930.0,2930
+3303203,Nilópolis,2023,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_assalariado,139.0,139
+3303203,Nilópolis,2023,117861,S Outras atividades de serviços,pessoal_ocupado_assalariado,290.0,290
+3303203,Nilópolis,2023,117888,T Serviços domésticos,pessoal_ocupado_assalariado,,-
+3303203,Nilópolis,2023,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_assalariado,,-
+3303500,Nova Iguaçu,2022,117897,Total,unidades_locais,18910.0,18910
+3303500,Nova Iguaçu,2022,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",unidades_locais,23.0,23
+3303500,Nova Iguaçu,2022,116880,B Indústrias extrativas,unidades_locais,11.0,11
+3303500,Nova Iguaçu,2022,116910,C Indústrias de transformação,unidades_locais,776.0,776
+3303500,Nova Iguaçu,2022,117296,D Eletricidade e gás,unidades_locais,18.0,18
+3303500,Nova Iguaçu,2022,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",unidades_locais,47.0,47
+3303500,Nova Iguaçu,2022,117329,F Construção,unidades_locais,1038.0,1038
+3303500,Nova Iguaçu,2022,117363,G Comércio; reparação de veículos automotores e motocicletas,unidades_locais,6900.0,6900
+3303500,Nova Iguaçu,2022,117484,"H Transporte, armazenagem e correio",unidades_locais,603.0,603
+3303500,Nova Iguaçu,2022,117543,I Alojamento e alimentação,unidades_locais,1132.0,1132
+3303500,Nova Iguaçu,2022,117555,J Informação e comunicação,unidades_locais,380.0,380
+3303500,Nova Iguaçu,2022,117608,"K Atividades financeiras, de seguros e serviços relacionados",unidades_locais,346.0,346
+3303500,Nova Iguaçu,2022,117666,L Atividades imobiliárias,unidades_locais,250.0,250
+3303500,Nova Iguaçu,2022,117673,"M Atividades profissionais, científicas e técnicas",unidades_locais,1006.0,1006
+3303500,Nova Iguaçu,2022,117714,N Atividades administrativas e serviços complementares,unidades_locais,1369.0,1369
+3303500,Nova Iguaçu,2022,117774,"O Administração pública, defesa e seguridade social",unidades_locais,50.0,50
+3303500,Nova Iguaçu,2022,117788,P Educação,unidades_locais,909.0,909
+3303500,Nova Iguaçu,2022,117810,Q Saúde humana e serviços sociais,unidades_locais,1284.0,1284
+3303500,Nova Iguaçu,2022,117838,"R Artes, cultura, esporte e recreação",unidades_locais,250.0,250
+3303500,Nova Iguaçu,2022,117861,S Outras atividades de serviços,unidades_locais,2518.0,2518
+3303500,Nova Iguaçu,2022,117888,T Serviços domésticos,unidades_locais,,-
+3303500,Nova Iguaçu,2022,117892,U Organismos internacionais e outras instituições extraterritoriais,unidades_locais,,-
+3303500,Nova Iguaçu,2023,117897,Total,unidades_locais,19843.0,19843
+3303500,Nova Iguaçu,2023,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",unidades_locais,27.0,27
+3303500,Nova Iguaçu,2023,116880,B Indústrias extrativas,unidades_locais,11.0,11
+3303500,Nova Iguaçu,2023,116910,C Indústrias de transformação,unidades_locais,802.0,802
+3303500,Nova Iguaçu,2023,117296,D Eletricidade e gás,unidades_locais,22.0,22
+3303500,Nova Iguaçu,2023,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",unidades_locais,48.0,48
+3303500,Nova Iguaçu,2023,117329,F Construção,unidades_locais,1110.0,1110
+3303500,Nova Iguaçu,2023,117363,G Comércio; reparação de veículos automotores e motocicletas,unidades_locais,7170.0,7170
+3303500,Nova Iguaçu,2023,117484,"H Transporte, armazenagem e correio",unidades_locais,616.0,616
+3303500,Nova Iguaçu,2023,117543,I Alojamento e alimentação,unidades_locais,1156.0,1156
+3303500,Nova Iguaçu,2023,117555,J Informação e comunicação,unidades_locais,430.0,430
+3303500,Nova Iguaçu,2023,117608,"K Atividades financeiras, de seguros e serviços relacionados",unidades_locais,356.0,356
+3303500,Nova Iguaçu,2023,117666,L Atividades imobiliárias,unidades_locais,281.0,281
+3303500,Nova Iguaçu,2023,117673,"M Atividades profissionais, científicas e técnicas",unidades_locais,1081.0,1081
+3303500,Nova Iguaçu,2023,117714,N Atividades administrativas e serviços complementares,unidades_locais,1458.0,1458
+3303500,Nova Iguaçu,2023,117774,"O Administração pública, defesa e seguridade social",unidades_locais,52.0,52
+3303500,Nova Iguaçu,2023,117788,P Educação,unidades_locais,969.0,969
+3303500,Nova Iguaçu,2023,117810,Q Saúde humana e serviços sociais,unidades_locais,1448.0,1448
+3303500,Nova Iguaçu,2023,117838,"R Artes, cultura, esporte e recreação",unidades_locais,272.0,272
+3303500,Nova Iguaçu,2023,117861,S Outras atividades de serviços,unidades_locais,2534.0,2534
+3303500,Nova Iguaçu,2023,117888,T Serviços domésticos,unidades_locais,,-
+3303500,Nova Iguaçu,2023,117892,U Organismos internacionais e outras instituições extraterritoriais,unidades_locais,,-
+3303500,Nova Iguaçu,2022,117897,Total,pessoal_ocupado_total,119492.0,119492
+3303500,Nova Iguaçu,2022,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_total,50.0,50
+3303500,Nova Iguaçu,2022,116880,B Indústrias extrativas,pessoal_ocupado_total,100.0,100
+3303500,Nova Iguaçu,2022,116910,C Indústrias de transformação,pessoal_ocupado_total,7685.0,7685
+3303500,Nova Iguaçu,2022,117296,D Eletricidade e gás,pessoal_ocupado_total,515.0,515
+3303500,Nova Iguaçu,2022,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_total,584.0,584
+3303500,Nova Iguaçu,2022,117329,F Construção,pessoal_ocupado_total,4444.0,4444
+3303500,Nova Iguaçu,2022,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_total,36528.0,36528
+3303500,Nova Iguaçu,2022,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_total,5758.0,5758
+3303500,Nova Iguaçu,2022,117543,I Alojamento e alimentação,pessoal_ocupado_total,6079.0,6079
+3303500,Nova Iguaçu,2022,117555,J Informação e comunicação,pessoal_ocupado_total,1403.0,1403
+3303500,Nova Iguaçu,2022,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_total,1860.0,1860
+3303500,Nova Iguaçu,2022,117666,L Atividades imobiliárias,pessoal_ocupado_total,723.0,723
+3303500,Nova Iguaçu,2022,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_total,2923.0,2923
+3303500,Nova Iguaçu,2022,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_total,13497.0,13497
+3303500,Nova Iguaçu,2022,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_total,8420.0,8420
+3303500,Nova Iguaçu,2022,117788,P Educação,pessoal_ocupado_total,8840.0,8840
+3303500,Nova Iguaçu,2022,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_total,15038.0,15038
+3303500,Nova Iguaçu,2022,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_total,1060.0,1060
+3303500,Nova Iguaçu,2022,117861,S Outras atividades de serviços,pessoal_ocupado_total,3985.0,3985
+3303500,Nova Iguaçu,2022,117888,T Serviços domésticos,pessoal_ocupado_total,,-
+3303500,Nova Iguaçu,2022,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_total,,-
+3303500,Nova Iguaçu,2023,117897,Total,pessoal_ocupado_total,119425.0,119425
+3303500,Nova Iguaçu,2023,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_total,67.0,67
+3303500,Nova Iguaçu,2023,116880,B Indústrias extrativas,pessoal_ocupado_total,94.0,94
+3303500,Nova Iguaçu,2023,116910,C Indústrias de transformação,pessoal_ocupado_total,7805.0,7805
+3303500,Nova Iguaçu,2023,117296,D Eletricidade e gás,pessoal_ocupado_total,522.0,522
+3303500,Nova Iguaçu,2023,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_total,681.0,681
+3303500,Nova Iguaçu,2023,117329,F Construção,pessoal_ocupado_total,4353.0,4353
+3303500,Nova Iguaçu,2023,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_total,36001.0,36001
+3303500,Nova Iguaçu,2023,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_total,5908.0,5908
+3303500,Nova Iguaçu,2023,117543,I Alojamento e alimentação,pessoal_ocupado_total,5989.0,5989
+3303500,Nova Iguaçu,2023,117555,J Informação e comunicação,pessoal_ocupado_total,1521.0,1521
+3303500,Nova Iguaçu,2023,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_total,1730.0,1730
+3303500,Nova Iguaçu,2023,117666,L Atividades imobiliárias,pessoal_ocupado_total,810.0,810
+3303500,Nova Iguaçu,2023,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_total,4755.0,4755
+3303500,Nova Iguaçu,2023,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_total,14564.0,14564
+3303500,Nova Iguaçu,2023,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_total,11772.0,11772
+3303500,Nova Iguaçu,2023,117788,P Educação,pessoal_ocupado_total,8934.0,8934
+3303500,Nova Iguaçu,2023,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_total,8856.0,8856
+3303500,Nova Iguaçu,2023,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_total,1104.0,1104
+3303500,Nova Iguaçu,2023,117861,S Outras atividades de serviços,pessoal_ocupado_total,3959.0,3959
+3303500,Nova Iguaçu,2023,117888,T Serviços domésticos,pessoal_ocupado_total,,-
+3303500,Nova Iguaçu,2023,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_total,,-
+3303500,Nova Iguaçu,2022,117897,Total,pessoal_ocupado_assalariado,96170.0,96170
+3303500,Nova Iguaçu,2022,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_assalariado,20.0,20
+3303500,Nova Iguaçu,2022,116880,B Indústrias extrativas,pessoal_ocupado_assalariado,88.0,88
+3303500,Nova Iguaçu,2022,116910,C Indústrias de transformação,pessoal_ocupado_assalariado,6667.0,6667
+3303500,Nova Iguaçu,2022,117296,D Eletricidade e gás,pessoal_ocupado_assalariado,513.0,513
+3303500,Nova Iguaçu,2022,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_assalariado,531.0,531
+3303500,Nova Iguaçu,2022,117329,F Construção,pessoal_ocupado_assalariado,3041.0,3041
+3303500,Nova Iguaçu,2022,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_assalariado,27829.0,27829
+3303500,Nova Iguaçu,2022,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_assalariado,5037.0,5037
+3303500,Nova Iguaçu,2022,117543,I Alojamento e alimentação,pessoal_ocupado_assalariado,4612.0,4612
+3303500,Nova Iguaçu,2022,117555,J Informação e comunicação,pessoal_ocupado_assalariado,898.0,898
+3303500,Nova Iguaçu,2022,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_assalariado,1411.0,1411
+3303500,Nova Iguaçu,2022,117666,L Atividades imobiliárias,pessoal_ocupado_assalariado,255.0,255
+3303500,Nova Iguaçu,2022,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_assalariado,1577.0,1577
+3303500,Nova Iguaçu,2022,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_assalariado,12277.0,12277
+3303500,Nova Iguaçu,2022,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_assalariado,8416.0,8416
+3303500,Nova Iguaçu,2022,117788,P Educação,pessoal_ocupado_assalariado,7613.0,7613
+3303500,Nova Iguaçu,2022,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_assalariado,13098.0,13098
+3303500,Nova Iguaçu,2022,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_assalariado,695.0,695
+3303500,Nova Iguaçu,2022,117861,S Outras atividades de serviços,pessoal_ocupado_assalariado,1592.0,1592
+3303500,Nova Iguaçu,2022,117888,T Serviços domésticos,pessoal_ocupado_assalariado,,-
+3303500,Nova Iguaçu,2022,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_assalariado,,-
+3303500,Nova Iguaçu,2023,117897,Total,pessoal_ocupado_assalariado,95388.0,95388
+3303500,Nova Iguaçu,2023,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_assalariado,26.0,26
+3303500,Nova Iguaçu,2023,116880,B Indústrias extrativas,pessoal_ocupado_assalariado,85.0,85
+3303500,Nova Iguaçu,2023,116910,C Indústrias de transformação,pessoal_ocupado_assalariado,6794.0,6794
+3303500,Nova Iguaçu,2023,117296,D Eletricidade e gás,pessoal_ocupado_assalariado,517.0,517
+3303500,Nova Iguaçu,2023,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_assalariado,644.0,644
+3303500,Nova Iguaçu,2023,117329,F Construção,pessoal_ocupado_assalariado,2883.0,2883
+3303500,Nova Iguaçu,2023,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_assalariado,27172.0,27172
+3303500,Nova Iguaçu,2023,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_assalariado,5181.0,5181
+3303500,Nova Iguaçu,2023,117543,I Alojamento e alimentação,pessoal_ocupado_assalariado,4528.0,4528
+3303500,Nova Iguaçu,2023,117555,J Informação e comunicação,pessoal_ocupado_assalariado,964.0,964
+3303500,Nova Iguaçu,2023,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_assalariado,1260.0,1260
+3303500,Nova Iguaçu,2023,117666,L Atividades imobiliárias,pessoal_ocupado_assalariado,293.0,293
+3303500,Nova Iguaçu,2023,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_assalariado,3333.0,3333
+3303500,Nova Iguaçu,2023,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_assalariado,13286.0,13286
+3303500,Nova Iguaçu,2023,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_assalariado,11768.0,11768
+3303500,Nova Iguaçu,2023,117788,P Educação,pessoal_ocupado_assalariado,7632.0,7632
+3303500,Nova Iguaçu,2023,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_assalariado,6720.0,6720
+3303500,Nova Iguaçu,2023,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_assalariado,716.0,716
+3303500,Nova Iguaçu,2023,117861,S Outras atividades de serviços,pessoal_ocupado_assalariado,1586.0,1586
+3303500,Nova Iguaçu,2023,117888,T Serviços domésticos,pessoal_ocupado_assalariado,,-
+3303500,Nova Iguaçu,2023,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_assalariado,,-
+3303609,Paracambi,2022,117897,Total,unidades_locais,1321.0,1321
+3303609,Paracambi,2022,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",unidades_locais,6.0,6
+3303609,Paracambi,2022,116880,B Indústrias extrativas,unidades_locais,1.0,1
+3303609,Paracambi,2022,116910,C Indústrias de transformação,unidades_locais,102.0,102
+3303609,Paracambi,2022,117296,D Eletricidade e gás,unidades_locais,7.0,7
+3303609,Paracambi,2022,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",unidades_locais,4.0,4
+3303609,Paracambi,2022,117329,F Construção,unidades_locais,55.0,55
+3303609,Paracambi,2022,117363,G Comércio; reparação de veículos automotores e motocicletas,unidades_locais,476.0,476
+3303609,Paracambi,2022,117484,"H Transporte, armazenagem e correio",unidades_locais,39.0,39
+3303609,Paracambi,2022,117543,I Alojamento e alimentação,unidades_locais,90.0,90
+3303609,Paracambi,2022,117555,J Informação e comunicação,unidades_locais,28.0,28
+3303609,Paracambi,2022,117608,"K Atividades financeiras, de seguros e serviços relacionados",unidades_locais,18.0,18
+3303609,Paracambi,2022,117666,L Atividades imobiliárias,unidades_locais,16.0,16
+3303609,Paracambi,2022,117673,"M Atividades profissionais, científicas e técnicas",unidades_locais,82.0,82
+3303609,Paracambi,2022,117714,N Atividades administrativas e serviços complementares,unidades_locais,68.0,68
+3303609,Paracambi,2022,117774,"O Administração pública, defesa e seguridade social",unidades_locais,16.0,16
+3303609,Paracambi,2022,117788,P Educação,unidades_locais,57.0,57
+3303609,Paracambi,2022,117810,Q Saúde humana e serviços sociais,unidades_locais,67.0,67
+3303609,Paracambi,2022,117838,"R Artes, cultura, esporte e recreação",unidades_locais,29.0,29
+3303609,Paracambi,2022,117861,S Outras atividades de serviços,unidades_locais,160.0,160
+3303609,Paracambi,2022,117888,T Serviços domésticos,unidades_locais,,-
+3303609,Paracambi,2022,117892,U Organismos internacionais e outras instituições extraterritoriais,unidades_locais,,-
+3303609,Paracambi,2023,117897,Total,unidades_locais,1375.0,1375
+3303609,Paracambi,2023,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",unidades_locais,7.0,7
+3303609,Paracambi,2023,116880,B Indústrias extrativas,unidades_locais,,-
+3303609,Paracambi,2023,116910,C Indústrias de transformação,unidades_locais,103.0,103
+3303609,Paracambi,2023,117296,D Eletricidade e gás,unidades_locais,8.0,8
+3303609,Paracambi,2023,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",unidades_locais,4.0,4
+3303609,Paracambi,2023,117329,F Construção,unidades_locais,59.0,59
+3303609,Paracambi,2023,117363,G Comércio; reparação de veículos automotores e motocicletas,unidades_locais,488.0,488
+3303609,Paracambi,2023,117484,"H Transporte, armazenagem e correio",unidades_locais,40.0,40
+3303609,Paracambi,2023,117543,I Alojamento e alimentação,unidades_locais,90.0,90
+3303609,Paracambi,2023,117555,J Informação e comunicação,unidades_locais,30.0,30
+3303609,Paracambi,2023,117608,"K Atividades financeiras, de seguros e serviços relacionados",unidades_locais,18.0,18
+3303609,Paracambi,2023,117666,L Atividades imobiliárias,unidades_locais,17.0,17
+3303609,Paracambi,2023,117673,"M Atividades profissionais, científicas e técnicas",unidades_locais,85.0,85
+3303609,Paracambi,2023,117714,N Atividades administrativas e serviços complementares,unidades_locais,72.0,72
+3303609,Paracambi,2023,117774,"O Administração pública, defesa e seguridade social",unidades_locais,16.0,16
+3303609,Paracambi,2023,117788,P Educação,unidades_locais,62.0,62
+3303609,Paracambi,2023,117810,Q Saúde humana e serviços sociais,unidades_locais,78.0,78
+3303609,Paracambi,2023,117838,"R Artes, cultura, esporte e recreação",unidades_locais,30.0,30
+3303609,Paracambi,2023,117861,S Outras atividades de serviços,unidades_locais,168.0,168
+3303609,Paracambi,2023,117888,T Serviços domésticos,unidades_locais,,-
+3303609,Paracambi,2023,117892,U Organismos internacionais e outras instituições extraterritoriais,unidades_locais,,-
+3303609,Paracambi,2022,117897,Total,pessoal_ocupado_total,8423.0,8423
+3303609,Paracambi,2022,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_total,,X
+3303609,Paracambi,2022,116880,B Indústrias extrativas,pessoal_ocupado_total,,X
+3303609,Paracambi,2022,116910,C Indústrias de transformação,pessoal_ocupado_total,1586.0,1586
+3303609,Paracambi,2022,117296,D Eletricidade e gás,pessoal_ocupado_total,13.0,13
+3303609,Paracambi,2022,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_total,25.0,25
+3303609,Paracambi,2022,117329,F Construção,pessoal_ocupado_total,105.0,105
+3303609,Paracambi,2022,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_total,1834.0,1834
+3303609,Paracambi,2022,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_total,171.0,171
+3303609,Paracambi,2022,117543,I Alojamento e alimentação,pessoal_ocupado_total,364.0,364
+3303609,Paracambi,2022,117555,J Informação e comunicação,pessoal_ocupado_total,123.0,123
+3303609,Paracambi,2022,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_total,98.0,98
+3303609,Paracambi,2022,117666,L Atividades imobiliárias,pessoal_ocupado_total,29.0,29
+3303609,Paracambi,2022,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_total,191.0,191
+3303609,Paracambi,2022,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_total,408.0,408
+3303609,Paracambi,2022,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_total,2628.0,2628
+3303609,Paracambi,2022,117788,P Educação,pessoal_ocupado_total,328.0,328
+3303609,Paracambi,2022,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_total,246.0,246
+3303609,Paracambi,2022,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_total,60.0,60
+3303609,Paracambi,2022,117861,S Outras atividades de serviços,pessoal_ocupado_total,203.0,203
+3303609,Paracambi,2022,117888,T Serviços domésticos,pessoal_ocupado_total,,-
+3303609,Paracambi,2022,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_total,,-
+3303609,Paracambi,2023,117897,Total,pessoal_ocupado_total,9248.0,9248
+3303609,Paracambi,2023,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_total,12.0,12
+3303609,Paracambi,2023,116880,B Indústrias extrativas,pessoal_ocupado_total,,-
+3303609,Paracambi,2023,116910,C Indústrias de transformação,pessoal_ocupado_total,1655.0,1655
+3303609,Paracambi,2023,117296,D Eletricidade e gás,pessoal_ocupado_total,13.0,13
+3303609,Paracambi,2023,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_total,46.0,46
+3303609,Paracambi,2023,117329,F Construção,pessoal_ocupado_total,126.0,126
+3303609,Paracambi,2023,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_total,1917.0,1917
+3303609,Paracambi,2023,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_total,185.0,185
+3303609,Paracambi,2023,117543,I Alojamento e alimentação,pessoal_ocupado_total,358.0,358
+3303609,Paracambi,2023,117555,J Informação e comunicação,pessoal_ocupado_total,113.0,113
+3303609,Paracambi,2023,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_total,102.0,102
+3303609,Paracambi,2023,117666,L Atividades imobiliárias,pessoal_ocupado_total,36.0,36
+3303609,Paracambi,2023,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_total,205.0,205
+3303609,Paracambi,2023,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_total,516.0,516
+3303609,Paracambi,2023,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_total,3074.0,3074
+3303609,Paracambi,2023,117788,P Educação,pessoal_ocupado_total,315.0,315
+3303609,Paracambi,2023,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_total,302.0,302
+3303609,Paracambi,2023,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_total,67.0,67
+3303609,Paracambi,2023,117861,S Outras atividades de serviços,pessoal_ocupado_total,206.0,206
+3303609,Paracambi,2023,117888,T Serviços domésticos,pessoal_ocupado_total,,-
+3303609,Paracambi,2023,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_total,,-
+3303609,Paracambi,2022,117897,Total,pessoal_ocupado_assalariado,6846.0,6846
+3303609,Paracambi,2022,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_assalariado,,X
+3303609,Paracambi,2022,116880,B Indústrias extrativas,pessoal_ocupado_assalariado,,X
+3303609,Paracambi,2022,116910,C Indústrias de transformação,pessoal_ocupado_assalariado,1453.0,1453
+3303609,Paracambi,2022,117296,D Eletricidade e gás,pessoal_ocupado_assalariado,7.0,7
+3303609,Paracambi,2022,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_assalariado,21.0,21
+3303609,Paracambi,2022,117329,F Construção,pessoal_ocupado_assalariado,32.0,32
+3303609,Paracambi,2022,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_assalariado,1237.0,1237
+3303609,Paracambi,2022,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_assalariado,129.0,129
+3303609,Paracambi,2022,117543,I Alojamento e alimentação,pessoal_ocupado_assalariado,254.0,254
+3303609,Paracambi,2022,117555,J Informação e comunicação,pessoal_ocupado_assalariado,76.0,76
+3303609,Paracambi,2022,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_assalariado,80.0,80
+3303609,Paracambi,2022,117666,L Atividades imobiliárias,pessoal_ocupado_assalariado,5.0,5
+3303609,Paracambi,2022,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_assalariado,80.0,80
+3303609,Paracambi,2022,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_assalariado,338.0,338
+3303609,Paracambi,2022,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_assalariado,2627.0,2627
+3303609,Paracambi,2022,117788,P Educação,pessoal_ocupado_assalariado,257.0,257
+3303609,Paracambi,2022,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_assalariado,162.0,162
+3303609,Paracambi,2022,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_assalariado,21.0,21
+3303609,Paracambi,2022,117861,S Outras atividades de serviços,pessoal_ocupado_assalariado,64.0,64
+3303609,Paracambi,2022,117888,T Serviços domésticos,pessoal_ocupado_assalariado,,-
+3303609,Paracambi,2022,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_assalariado,,-
+3303609,Paracambi,2023,117897,Total,pessoal_ocupado_assalariado,7630.0,7630
+3303609,Paracambi,2023,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_assalariado,4.0,4
+3303609,Paracambi,2023,116880,B Indústrias extrativas,pessoal_ocupado_assalariado,,-
+3303609,Paracambi,2023,116910,C Indústrias de transformação,pessoal_ocupado_assalariado,1527.0,1527
+3303609,Paracambi,2023,117296,D Eletricidade e gás,pessoal_ocupado_assalariado,7.0,7
+3303609,Paracambi,2023,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_assalariado,42.0,42
+3303609,Paracambi,2023,117329,F Construção,pessoal_ocupado_assalariado,55.0,55
+3303609,Paracambi,2023,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_assalariado,1318.0,1318
+3303609,Paracambi,2023,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_assalariado,144.0,144
+3303609,Paracambi,2023,117543,I Alojamento e alimentação,pessoal_ocupado_assalariado,244.0,244
+3303609,Paracambi,2023,117555,J Informação e comunicação,pessoal_ocupado_assalariado,64.0,64
+3303609,Paracambi,2023,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_assalariado,85.0,85
+3303609,Paracambi,2023,117666,L Atividades imobiliárias,pessoal_ocupado_assalariado,10.0,10
+3303609,Paracambi,2023,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_assalariado,90.0,90
+3303609,Paracambi,2023,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_assalariado,432.0,432
+3303609,Paracambi,2023,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_assalariado,3073.0,3073
+3303609,Paracambi,2023,117788,P Educação,pessoal_ocupado_assalariado,236.0,236
+3303609,Paracambi,2023,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_assalariado,205.0,205
+3303609,Paracambi,2023,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_assalariado,29.0,29
+3303609,Paracambi,2023,117861,S Outras atividades de serviços,pessoal_ocupado_assalariado,65.0,65
+3303609,Paracambi,2023,117888,T Serviços domésticos,pessoal_ocupado_assalariado,,-
+3303609,Paracambi,2023,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_assalariado,,-
+3304144,Queimados,2022,117897,Total,unidades_locais,2643.0,2643
+3304144,Queimados,2022,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",unidades_locais,2.0,2
+3304144,Queimados,2022,116880,B Indústrias extrativas,unidades_locais,7.0,7
+3304144,Queimados,2022,116910,C Indústrias de transformação,unidades_locais,183.0,183
+3304144,Queimados,2022,117296,D Eletricidade e gás,unidades_locais,4.0,4
+3304144,Queimados,2022,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",unidades_locais,20.0,20
+3304144,Queimados,2022,117329,F Construção,unidades_locais,194.0,194
+3304144,Queimados,2022,117363,G Comércio; reparação de veículos automotores e motocicletas,unidades_locais,962.0,962
+3304144,Queimados,2022,117484,"H Transporte, armazenagem e correio",unidades_locais,106.0,106
+3304144,Queimados,2022,117543,I Alojamento e alimentação,unidades_locais,120.0,120
+3304144,Queimados,2022,117555,J Informação e comunicação,unidades_locais,51.0,51
+3304144,Queimados,2022,117608,"K Atividades financeiras, de seguros e serviços relacionados",unidades_locais,32.0,32
+3304144,Queimados,2022,117666,L Atividades imobiliárias,unidades_locais,21.0,21
+3304144,Queimados,2022,117673,"M Atividades profissionais, científicas e técnicas",unidades_locais,105.0,105
+3304144,Queimados,2022,117714,N Atividades administrativas e serviços complementares,unidades_locais,132.0,132
+3304144,Queimados,2022,117774,"O Administração pública, defesa e seguridade social",unidades_locais,12.0,12
+3304144,Queimados,2022,117788,P Educação,unidades_locais,130.0,130
+3304144,Queimados,2022,117810,Q Saúde humana e serviços sociais,unidades_locais,126.0,126
+3304144,Queimados,2022,117838,"R Artes, cultura, esporte e recreação",unidades_locais,39.0,39
+3304144,Queimados,2022,117861,S Outras atividades de serviços,unidades_locais,397.0,397
+3304144,Queimados,2022,117888,T Serviços domésticos,unidades_locais,,-
+3304144,Queimados,2022,117892,U Organismos internacionais e outras instituições extraterritoriais,unidades_locais,,-
+3304144,Queimados,2023,117897,Total,unidades_locais,2769.0,2769
+3304144,Queimados,2023,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",unidades_locais,1.0,1
+3304144,Queimados,2023,116880,B Indústrias extrativas,unidades_locais,6.0,6
+3304144,Queimados,2023,116910,C Indústrias de transformação,unidades_locais,190.0,190
+3304144,Queimados,2023,117296,D Eletricidade e gás,unidades_locais,5.0,5
+3304144,Queimados,2023,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",unidades_locais,26.0,26
+3304144,Queimados,2023,117329,F Construção,unidades_locais,200.0,200
+3304144,Queimados,2023,117363,G Comércio; reparação de veículos automotores e motocicletas,unidades_locais,1019.0,1019
+3304144,Queimados,2023,117484,"H Transporte, armazenagem e correio",unidades_locais,113.0,113
+3304144,Queimados,2023,117543,I Alojamento e alimentação,unidades_locais,119.0,119
+3304144,Queimados,2023,117555,J Informação e comunicação,unidades_locais,51.0,51
+3304144,Queimados,2023,117608,"K Atividades financeiras, de seguros e serviços relacionados",unidades_locais,32.0,32
+3304144,Queimados,2023,117666,L Atividades imobiliárias,unidades_locais,18.0,18
+3304144,Queimados,2023,117673,"M Atividades profissionais, científicas e técnicas",unidades_locais,108.0,108
+3304144,Queimados,2023,117714,N Atividades administrativas e serviços complementares,unidades_locais,146.0,146
+3304144,Queimados,2023,117774,"O Administração pública, defesa e seguridade social",unidades_locais,13.0,13
+3304144,Queimados,2023,117788,P Educação,unidades_locais,136.0,136
+3304144,Queimados,2023,117810,Q Saúde humana e serviços sociais,unidades_locais,138.0,138
+3304144,Queimados,2023,117838,"R Artes, cultura, esporte e recreação",unidades_locais,50.0,50
+3304144,Queimados,2023,117861,S Outras atividades de serviços,unidades_locais,398.0,398
+3304144,Queimados,2023,117888,T Serviços domésticos,unidades_locais,,-
+3304144,Queimados,2023,117892,U Organismos internacionais e outras instituições extraterritoriais,unidades_locais,,-
+3304144,Queimados,2022,117897,Total,pessoal_ocupado_total,20724.0,20724
+3304144,Queimados,2022,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_total,,X
+3304144,Queimados,2022,116880,B Indústrias extrativas,pessoal_ocupado_total,82.0,82
+3304144,Queimados,2022,116910,C Indústrias de transformação,pessoal_ocupado_total,3848.0,3848
+3304144,Queimados,2022,117296,D Eletricidade e gás,pessoal_ocupado_total,,X
+3304144,Queimados,2022,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_total,249.0,249
+3304144,Queimados,2022,117329,F Construção,pessoal_ocupado_total,596.0,596
+3304144,Queimados,2022,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_total,6742.0,6742
+3304144,Queimados,2022,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_total,1925.0,1925
+3304144,Queimados,2022,117543,I Alojamento e alimentação,pessoal_ocupado_total,564.0,564
+3304144,Queimados,2022,117555,J Informação e comunicação,pessoal_ocupado_total,156.0,156
+3304144,Queimados,2022,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_total,147.0,147
+3304144,Queimados,2022,117666,L Atividades imobiliárias,pessoal_ocupado_total,40.0,40
+3304144,Queimados,2022,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_total,253.0,253
+3304144,Queimados,2022,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_total,823.0,823
+3304144,Queimados,2022,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_total,3037.0,3037
+3304144,Queimados,2022,117788,P Educação,pessoal_ocupado_total,1005.0,1005
+3304144,Queimados,2022,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_total,521.0,521
+3304144,Queimados,2022,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_total,135.0,135
+3304144,Queimados,2022,117861,S Outras atividades de serviços,pessoal_ocupado_total,597.0,597
+3304144,Queimados,2022,117888,T Serviços domésticos,pessoal_ocupado_total,,-
+3304144,Queimados,2022,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_total,,-
+3304144,Queimados,2023,117897,Total,pessoal_ocupado_total,21491.0,21491
+3304144,Queimados,2023,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_total,,X
+3304144,Queimados,2023,116880,B Indústrias extrativas,pessoal_ocupado_total,92.0,92
+3304144,Queimados,2023,116910,C Indústrias de transformação,pessoal_ocupado_total,3346.0,3346
+3304144,Queimados,2023,117296,D Eletricidade e gás,pessoal_ocupado_total,,X
+3304144,Queimados,2023,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_total,208.0,208
+3304144,Queimados,2023,117329,F Construção,pessoal_ocupado_total,657.0,657
+3304144,Queimados,2023,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_total,6901.0,6901
+3304144,Queimados,2023,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_total,1720.0,1720
+3304144,Queimados,2023,117543,I Alojamento e alimentação,pessoal_ocupado_total,562.0,562
+3304144,Queimados,2023,117555,J Informação e comunicação,pessoal_ocupado_total,131.0,131
+3304144,Queimados,2023,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_total,159.0,159
+3304144,Queimados,2023,117666,L Atividades imobiliárias,pessoal_ocupado_total,33.0,33
+3304144,Queimados,2023,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_total,256.0,256
+3304144,Queimados,2023,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_total,1064.0,1064
+3304144,Queimados,2023,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_total,3964.0,3964
+3304144,Queimados,2023,117788,P Educação,pessoal_ocupado_total,1050.0,1050
+3304144,Queimados,2023,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_total,584.0,584
+3304144,Queimados,2023,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_total,174.0,174
+3304144,Queimados,2023,117861,S Outras atividades de serviços,pessoal_ocupado_total,587.0,587
+3304144,Queimados,2023,117888,T Serviços domésticos,pessoal_ocupado_total,,-
+3304144,Queimados,2023,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_total,,-
+3304144,Queimados,2022,117897,Total,pessoal_ocupado_assalariado,17587.0,17587
+3304144,Queimados,2022,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_assalariado,,X
+3304144,Queimados,2022,116880,B Indústrias extrativas,pessoal_ocupado_assalariado,71.0,71
+3304144,Queimados,2022,116910,C Indústrias de transformação,pessoal_ocupado_assalariado,3646.0,3646
+3304144,Queimados,2022,117296,D Eletricidade e gás,pessoal_ocupado_assalariado,,X
+3304144,Queimados,2022,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_assalariado,228.0,228
+3304144,Queimados,2022,117329,F Construção,pessoal_ocupado_assalariado,323.0,323
+3304144,Queimados,2022,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_assalariado,5572.0,5572
+3304144,Queimados,2022,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_assalariado,1813.0,1813
+3304144,Queimados,2022,117543,I Alojamento e alimentação,pessoal_ocupado_assalariado,423.0,423
+3304144,Queimados,2022,117555,J Informação e comunicação,pessoal_ocupado_assalariado,94.0,94
+3304144,Queimados,2022,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_assalariado,115.0,115
+3304144,Queimados,2022,117666,L Atividades imobiliárias,pessoal_ocupado_assalariado,7.0,7
+3304144,Queimados,2022,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_assalariado,113.0,113
+3304144,Queimados,2022,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_assalariado,671.0,671
+3304144,Queimados,2022,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_assalariado,3037.0,3037
+3304144,Queimados,2022,117788,P Educação,pessoal_ocupado_assalariado,835.0,835
+3304144,Queimados,2022,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_assalariado,352.0,352
+3304144,Queimados,2022,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_assalariado,76.0,76
+3304144,Queimados,2022,117861,S Outras atividades de serviços,pessoal_ocupado_assalariado,210.0,210
+3304144,Queimados,2022,117888,T Serviços domésticos,pessoal_ocupado_assalariado,,-
+3304144,Queimados,2022,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_assalariado,,-
+3304144,Queimados,2023,117897,Total,pessoal_ocupado_assalariado,18312.0,18312
+3304144,Queimados,2023,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_assalariado,,X
+3304144,Queimados,2023,116880,B Indústrias extrativas,pessoal_ocupado_assalariado,81.0,81
+3304144,Queimados,2023,116910,C Indústrias de transformação,pessoal_ocupado_assalariado,3133.0,3133
+3304144,Queimados,2023,117296,D Eletricidade e gás,pessoal_ocupado_assalariado,,X
+3304144,Queimados,2023,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_assalariado,181.0,181
+3304144,Queimados,2023,117329,F Construção,pessoal_ocupado_assalariado,397.0,397
+3304144,Queimados,2023,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_assalariado,5702.0,5702
+3304144,Queimados,2023,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_assalariado,1616.0,1616
+3304144,Queimados,2023,117543,I Alojamento e alimentação,pessoal_ocupado_assalariado,420.0,420
+3304144,Queimados,2023,117555,J Informação e comunicação,pessoal_ocupado_assalariado,72.0,72
+3304144,Queimados,2023,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_assalariado,125.0,125
+3304144,Queimados,2023,117666,L Atividades imobiliárias,pessoal_ocupado_assalariado,8.0,8
+3304144,Queimados,2023,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_assalariado,117.0,117
+3304144,Queimados,2023,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_assalariado,893.0,893
+3304144,Queimados,2023,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_assalariado,3964.0,3964
+3304144,Queimados,2023,117788,P Educação,pessoal_ocupado_assalariado,877.0,877
+3304144,Queimados,2023,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_assalariado,403.0,403
+3304144,Queimados,2023,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_assalariado,104.0,104
+3304144,Queimados,2023,117861,S Outras atividades de serviços,pessoal_ocupado_assalariado,218.0,218
+3304144,Queimados,2023,117888,T Serviços domésticos,pessoal_ocupado_assalariado,,-
+3304144,Queimados,2023,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_assalariado,,-
+3305554,Seropédica,2022,117897,Total,unidades_locais,1753.0,1753
+3305554,Seropédica,2022,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",unidades_locais,9.0,9
+3305554,Seropédica,2022,116880,B Indústrias extrativas,unidades_locais,81.0,81
+3305554,Seropédica,2022,116910,C Indústrias de transformação,unidades_locais,105.0,105
+3305554,Seropédica,2022,117296,D Eletricidade e gás,unidades_locais,16.0,16
+3305554,Seropédica,2022,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",unidades_locais,11.0,11
+3305554,Seropédica,2022,117329,F Construção,unidades_locais,97.0,97
+3305554,Seropédica,2022,117363,G Comércio; reparação de veículos automotores e motocicletas,unidades_locais,567.0,567
+3305554,Seropédica,2022,117484,"H Transporte, armazenagem e correio",unidades_locais,103.0,103
+3305554,Seropédica,2022,117543,I Alojamento e alimentação,unidades_locais,84.0,84
+3305554,Seropédica,2022,117555,J Informação e comunicação,unidades_locais,26.0,26
+3305554,Seropédica,2022,117608,"K Atividades financeiras, de seguros e serviços relacionados",unidades_locais,16.0,16
+3305554,Seropédica,2022,117666,L Atividades imobiliárias,unidades_locais,10.0,10
+3305554,Seropédica,2022,117673,"M Atividades profissionais, científicas e técnicas",unidades_locais,82.0,82
+3305554,Seropédica,2022,117714,N Atividades administrativas e serviços complementares,unidades_locais,76.0,76
+3305554,Seropédica,2022,117774,"O Administração pública, defesa e seguridade social",unidades_locais,7.0,7
+3305554,Seropédica,2022,117788,P Educação,unidades_locais,99.0,99
+3305554,Seropédica,2022,117810,Q Saúde humana e serviços sociais,unidades_locais,96.0,96
+3305554,Seropédica,2022,117838,"R Artes, cultura, esporte e recreação",unidades_locais,30.0,30
+3305554,Seropédica,2022,117861,S Outras atividades de serviços,unidades_locais,238.0,238
+3305554,Seropédica,2022,117888,T Serviços domésticos,unidades_locais,,-
+3305554,Seropédica,2022,117892,U Organismos internacionais e outras instituições extraterritoriais,unidades_locais,,-
+3305554,Seropédica,2023,117897,Total,unidades_locais,1856.0,1856
+3305554,Seropédica,2023,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",unidades_locais,8.0,8
+3305554,Seropédica,2023,116880,B Indústrias extrativas,unidades_locais,80.0,80
+3305554,Seropédica,2023,116910,C Indústrias de transformação,unidades_locais,114.0,114
+3305554,Seropédica,2023,117296,D Eletricidade e gás,unidades_locais,19.0,19
+3305554,Seropédica,2023,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",unidades_locais,12.0,12
+3305554,Seropédica,2023,117329,F Construção,unidades_locais,106.0,106
+3305554,Seropédica,2023,117363,G Comércio; reparação de veículos automotores e motocicletas,unidades_locais,593.0,593
+3305554,Seropédica,2023,117484,"H Transporte, armazenagem e correio",unidades_locais,98.0,98
+3305554,Seropédica,2023,117543,I Alojamento e alimentação,unidades_locais,94.0,94
+3305554,Seropédica,2023,117555,J Informação e comunicação,unidades_locais,24.0,24
+3305554,Seropédica,2023,117608,"K Atividades financeiras, de seguros e serviços relacionados",unidades_locais,15.0,15
+3305554,Seropédica,2023,117666,L Atividades imobiliárias,unidades_locais,10.0,10
+3305554,Seropédica,2023,117673,"M Atividades profissionais, científicas e técnicas",unidades_locais,92.0,92
+3305554,Seropédica,2023,117714,N Atividades administrativas e serviços complementares,unidades_locais,91.0,91
+3305554,Seropédica,2023,117774,"O Administração pública, defesa e seguridade social",unidades_locais,14.0,14
+3305554,Seropédica,2023,117788,P Educação,unidades_locais,100.0,100
+3305554,Seropédica,2023,117810,Q Saúde humana e serviços sociais,unidades_locais,104.0,104
+3305554,Seropédica,2023,117838,"R Artes, cultura, esporte e recreação",unidades_locais,28.0,28
+3305554,Seropédica,2023,117861,S Outras atividades de serviços,unidades_locais,254.0,254
+3305554,Seropédica,2023,117888,T Serviços domésticos,unidades_locais,,-
+3305554,Seropédica,2023,117892,U Organismos internacionais e outras instituições extraterritoriais,unidades_locais,,-
+3305554,Seropédica,2022,117897,Total,pessoal_ocupado_total,17164.0,17164
+3305554,Seropédica,2022,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_total,41.0,41
+3305554,Seropédica,2022,116880,B Indústrias extrativas,pessoal_ocupado_total,522.0,522
+3305554,Seropédica,2022,116910,C Indústrias de transformação,pessoal_ocupado_total,2240.0,2240
+3305554,Seropédica,2022,117296,D Eletricidade e gás,pessoal_ocupado_total,134.0,134
+3305554,Seropédica,2022,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_total,318.0,318
+3305554,Seropédica,2022,117329,F Construção,pessoal_ocupado_total,326.0,326
+3305554,Seropédica,2022,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_total,3266.0,3266
+3305554,Seropédica,2022,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_total,941.0,941
+3305554,Seropédica,2022,117543,I Alojamento e alimentação,pessoal_ocupado_total,402.0,402
+3305554,Seropédica,2022,117555,J Informação e comunicação,pessoal_ocupado_total,99.0,99
+3305554,Seropédica,2022,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_total,88.0,88
+3305554,Seropédica,2022,117666,L Atividades imobiliárias,pessoal_ocupado_total,33.0,33
+3305554,Seropédica,2022,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_total,398.0,398
+3305554,Seropédica,2022,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_total,468.0,468
+3305554,Seropédica,2022,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_total,2811.0,2811
+3305554,Seropédica,2022,117788,P Educação,pessoal_ocupado_total,2827.0,2827
+3305554,Seropédica,2022,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_total,1849.0,1849
+3305554,Seropédica,2022,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_total,90.0,90
+3305554,Seropédica,2022,117861,S Outras atividades de serviços,pessoal_ocupado_total,311.0,311
+3305554,Seropédica,2022,117888,T Serviços domésticos,pessoal_ocupado_total,,-
+3305554,Seropédica,2022,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_total,,-
+3305554,Seropédica,2023,117897,Total,pessoal_ocupado_total,21383.0,21383
+3305554,Seropédica,2023,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_total,27.0,27
+3305554,Seropédica,2023,116880,B Indústrias extrativas,pessoal_ocupado_total,557.0,557
+3305554,Seropédica,2023,116910,C Indústrias de transformação,pessoal_ocupado_total,2403.0,2403
+3305554,Seropédica,2023,117296,D Eletricidade e gás,pessoal_ocupado_total,133.0,133
+3305554,Seropédica,2023,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_total,386.0,386
+3305554,Seropédica,2023,117329,F Construção,pessoal_ocupado_total,361.0,361
+3305554,Seropédica,2023,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_total,4313.0,4313
+3305554,Seropédica,2023,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_total,1057.0,1057
+3305554,Seropédica,2023,117543,I Alojamento e alimentação,pessoal_ocupado_total,413.0,413
+3305554,Seropédica,2023,117555,J Informação e comunicação,pessoal_ocupado_total,239.0,239
+3305554,Seropédica,2023,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_total,92.0,92
+3305554,Seropédica,2023,117666,L Atividades imobiliárias,pessoal_ocupado_total,27.0,27
+3305554,Seropédica,2023,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_total,398.0,398
+3305554,Seropédica,2023,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_total,886.0,886
+3305554,Seropédica,2023,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_total,4359.0,4359
+3305554,Seropédica,2023,117788,P Educação,pessoal_ocupado_total,3076.0,3076
+3305554,Seropédica,2023,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_total,2228.0,2228
+3305554,Seropédica,2023,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_total,109.0,109
+3305554,Seropédica,2023,117861,S Outras atividades de serviços,pessoal_ocupado_total,319.0,319
+3305554,Seropédica,2023,117888,T Serviços domésticos,pessoal_ocupado_total,,-
+3305554,Seropédica,2023,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_total,,-
+3305554,Seropédica,2022,117897,Total,pessoal_ocupado_assalariado,15162.0,15162
+3305554,Seropédica,2022,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_assalariado,24.0,24
+3305554,Seropédica,2022,116880,B Indústrias extrativas,pessoal_ocupado_assalariado,405.0,405
+3305554,Seropédica,2022,116910,C Indústrias de transformação,pessoal_ocupado_assalariado,2115.0,2115
+3305554,Seropédica,2022,117296,D Eletricidade e gás,pessoal_ocupado_assalariado,128.0,128
+3305554,Seropédica,2022,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_assalariado,309.0,309
+3305554,Seropédica,2022,117329,F Construção,pessoal_ocupado_assalariado,192.0,192
+3305554,Seropédica,2022,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_assalariado,2567.0,2567
+3305554,Seropédica,2022,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_assalariado,829.0,829
+3305554,Seropédica,2022,117543,I Alojamento e alimentação,pessoal_ocupado_assalariado,303.0,303
+3305554,Seropédica,2022,117555,J Informação e comunicação,pessoal_ocupado_assalariado,73.0,73
+3305554,Seropédica,2022,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_assalariado,71.0,71
+3305554,Seropédica,2022,117666,L Atividades imobiliárias,pessoal_ocupado_assalariado,13.0,13
+3305554,Seropédica,2022,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_assalariado,301.0,301
+3305554,Seropédica,2022,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_assalariado,384.0,384
+3305554,Seropédica,2022,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_assalariado,2811.0,2811
+3305554,Seropédica,2022,117788,P Educação,pessoal_ocupado_assalariado,2736.0,2736
+3305554,Seropédica,2022,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_assalariado,1769.0,1769
+3305554,Seropédica,2022,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_assalariado,49.0,49
+3305554,Seropédica,2022,117861,S Outras atividades de serviços,pessoal_ocupado_assalariado,83.0,83
+3305554,Seropédica,2022,117888,T Serviços domésticos,pessoal_ocupado_assalariado,,-
+3305554,Seropédica,2022,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_assalariado,,-
+3305554,Seropédica,2023,117897,Total,pessoal_ocupado_assalariado,19246.0,19246
+3305554,Seropédica,2023,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_assalariado,14.0,14
+3305554,Seropédica,2023,116880,B Indústrias extrativas,pessoal_ocupado_assalariado,443.0,443
+3305554,Seropédica,2023,116910,C Indústrias de transformação,pessoal_ocupado_assalariado,2270.0,2270
+3305554,Seropédica,2023,117296,D Eletricidade e gás,pessoal_ocupado_assalariado,128.0,128
+3305554,Seropédica,2023,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_assalariado,377.0,377
+3305554,Seropédica,2023,117329,F Construção,pessoal_ocupado_assalariado,223.0,223
+3305554,Seropédica,2023,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_assalariado,3597.0,3597
+3305554,Seropédica,2023,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_assalariado,946.0,946
+3305554,Seropédica,2023,117543,I Alojamento e alimentação,pessoal_ocupado_assalariado,307.0,307
+3305554,Seropédica,2023,117555,J Informação e comunicação,pessoal_ocupado_assalariado,212.0,212
+3305554,Seropédica,2023,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_assalariado,76.0,76
+3305554,Seropédica,2023,117666,L Atividades imobiliárias,pessoal_ocupado_assalariado,13.0,13
+3305554,Seropédica,2023,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_assalariado,281.0,281
+3305554,Seropédica,2023,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_assalariado,777.0,777
+3305554,Seropédica,2023,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_assalariado,4359.0,4359
+3305554,Seropédica,2023,117788,P Educação,pessoal_ocupado_assalariado,2939.0,2939
+3305554,Seropédica,2023,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_assalariado,2133.0,2133
+3305554,Seropédica,2023,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_assalariado,70.0,70
+3305554,Seropédica,2023,117861,S Outras atividades de serviços,pessoal_ocupado_assalariado,81.0,81
+3305554,Seropédica,2023,117888,T Serviços domésticos,pessoal_ocupado_assalariado,,-
+3305554,Seropédica,2023,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_assalariado,,-
+3305109,São João de Meriti,2022,117897,Total,unidades_locais,9337.0,9337
+3305109,São João de Meriti,2022,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",unidades_locais,4.0,4
+3305109,São João de Meriti,2022,116880,B Indústrias extrativas,unidades_locais,1.0,1
+3305109,São João de Meriti,2022,116910,C Indústrias de transformação,unidades_locais,665.0,665
+3305109,São João de Meriti,2022,117296,D Eletricidade e gás,unidades_locais,7.0,7
+3305109,São João de Meriti,2022,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",unidades_locais,47.0,47
+3305109,São João de Meriti,2022,117329,F Construção,unidades_locais,344.0,344
+3305109,São João de Meriti,2022,117363,G Comércio; reparação de veículos automotores e motocicletas,unidades_locais,3897.0,3897
+3305109,São João de Meriti,2022,117484,"H Transporte, armazenagem e correio",unidades_locais,431.0,431
+3305109,São João de Meriti,2022,117543,I Alojamento e alimentação,unidades_locais,501.0,501
+3305109,São João de Meriti,2022,117555,J Informação e comunicação,unidades_locais,156.0,156
+3305109,São João de Meriti,2022,117608,"K Atividades financeiras, de seguros e serviços relacionados",unidades_locais,89.0,89
+3305109,São João de Meriti,2022,117666,L Atividades imobiliárias,unidades_locais,69.0,69
+3305109,São João de Meriti,2022,117673,"M Atividades profissionais, científicas e técnicas",unidades_locais,359.0,359
+3305109,São João de Meriti,2022,117714,N Atividades administrativas e serviços complementares,unidades_locais,474.0,474
+3305109,São João de Meriti,2022,117774,"O Administração pública, defesa e seguridade social",unidades_locais,28.0,28
+3305109,São João de Meriti,2022,117788,P Educação,unidades_locais,439.0,439
+3305109,São João de Meriti,2022,117810,Q Saúde humana e serviços sociais,unidades_locais,423.0,423
+3305109,São João de Meriti,2022,117838,"R Artes, cultura, esporte e recreação",unidades_locais,133.0,133
+3305109,São João de Meriti,2022,117861,S Outras atividades de serviços,unidades_locais,1270.0,1270
+3305109,São João de Meriti,2022,117888,T Serviços domésticos,unidades_locais,,-
+3305109,São João de Meriti,2022,117892,U Organismos internacionais e outras instituições extraterritoriais,unidades_locais,,-
+3305109,São João de Meriti,2023,117897,Total,unidades_locais,9638.0,9638
+3305109,São João de Meriti,2023,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",unidades_locais,3.0,3
+3305109,São João de Meriti,2023,116880,B Indústrias extrativas,unidades_locais,1.0,1
+3305109,São João de Meriti,2023,116910,C Indústrias de transformação,unidades_locais,691.0,691
+3305109,São João de Meriti,2023,117296,D Eletricidade e gás,unidades_locais,7.0,7
+3305109,São João de Meriti,2023,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",unidades_locais,44.0,44
+3305109,São João de Meriti,2023,117329,F Construção,unidades_locais,352.0,352
+3305109,São João de Meriti,2023,117363,G Comércio; reparação de veículos automotores e motocicletas,unidades_locais,3991.0,3991
+3305109,São João de Meriti,2023,117484,"H Transporte, armazenagem e correio",unidades_locais,440.0,440
+3305109,São João de Meriti,2023,117543,I Alojamento e alimentação,unidades_locais,502.0,502
+3305109,São João de Meriti,2023,117555,J Informação e comunicação,unidades_locais,166.0,166
+3305109,São João de Meriti,2023,117608,"K Atividades financeiras, de seguros e serviços relacionados",unidades_locais,89.0,89
+3305109,São João de Meriti,2023,117666,L Atividades imobiliárias,unidades_locais,72.0,72
+3305109,São João de Meriti,2023,117673,"M Atividades profissionais, científicas e técnicas",unidades_locais,382.0,382
+3305109,São João de Meriti,2023,117714,N Atividades administrativas e serviços complementares,unidades_locais,506.0,506
+3305109,São João de Meriti,2023,117774,"O Administração pública, defesa e seguridade social",unidades_locais,29.0,29
+3305109,São João de Meriti,2023,117788,P Educação,unidades_locais,458.0,458
+3305109,São João de Meriti,2023,117810,Q Saúde humana e serviços sociais,unidades_locais,465.0,465
+3305109,São João de Meriti,2023,117838,"R Artes, cultura, esporte e recreação",unidades_locais,145.0,145
+3305109,São João de Meriti,2023,117861,S Outras atividades de serviços,unidades_locais,1295.0,1295
+3305109,São João de Meriti,2023,117888,T Serviços domésticos,unidades_locais,,-
+3305109,São João de Meriti,2023,117892,U Organismos internacionais e outras instituições extraterritoriais,unidades_locais,,-
+3305109,São João de Meriti,2022,117897,Total,pessoal_ocupado_total,65538.0,65538
+3305109,São João de Meriti,2022,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_total,8.0,8
+3305109,São João de Meriti,2022,116880,B Indústrias extrativas,pessoal_ocupado_total,,X
+3305109,São João de Meriti,2022,116910,C Indústrias de transformação,pessoal_ocupado_total,3842.0,3842
+3305109,São João de Meriti,2022,117296,D Eletricidade e gás,pessoal_ocupado_total,,X
+3305109,São João de Meriti,2022,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_total,190.0,190
+3305109,São João de Meriti,2022,117329,F Construção,pessoal_ocupado_total,1206.0,1206
+3305109,São João de Meriti,2022,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_total,19938.0,19938
+3305109,São João de Meriti,2022,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_total,7250.0,7250
+3305109,São João de Meriti,2022,117543,I Alojamento e alimentação,pessoal_ocupado_total,3492.0,3492
+3305109,São João de Meriti,2022,117555,J Informação e comunicação,pessoal_ocupado_total,813.0,813
+3305109,São João de Meriti,2022,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_total,643.0,643
+3305109,São João de Meriti,2022,117666,L Atividades imobiliárias,pessoal_ocupado_total,225.0,225
+3305109,São João de Meriti,2022,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_total,1418.0,1418
+3305109,São João de Meriti,2022,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_total,8425.0,8425
+3305109,São João de Meriti,2022,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_total,9410.0,9410
+3305109,São João de Meriti,2022,117788,P Educação,pessoal_ocupado_total,3817.0,3817
+3305109,São João de Meriti,2022,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_total,2258.0,2258
+3305109,São João de Meriti,2022,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_total,469.0,469
+3305109,São João de Meriti,2022,117861,S Outras atividades de serviços,pessoal_ocupado_total,2130.0,2130
+3305109,São João de Meriti,2022,117888,T Serviços domésticos,pessoal_ocupado_total,,-
+3305109,São João de Meriti,2022,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_total,,-
+3305109,São João de Meriti,2023,117897,Total,pessoal_ocupado_total,74324.0,74324
+3305109,São João de Meriti,2023,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_total,5.0,5
+3305109,São João de Meriti,2023,116880,B Indústrias extrativas,pessoal_ocupado_total,,X
+3305109,São João de Meriti,2023,116910,C Indústrias de transformação,pessoal_ocupado_total,4033.0,4033
+3305109,São João de Meriti,2023,117296,D Eletricidade e gás,pessoal_ocupado_total,,X
+3305109,São João de Meriti,2023,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_total,188.0,188
+3305109,São João de Meriti,2023,117329,F Construção,pessoal_ocupado_total,1313.0,1313
+3305109,São João de Meriti,2023,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_total,19691.0,19691
+3305109,São João de Meriti,2023,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_total,7819.0,7819
+3305109,São João de Meriti,2023,117543,I Alojamento e alimentação,pessoal_ocupado_total,4874.0,4874
+3305109,São João de Meriti,2023,117555,J Informação e comunicação,pessoal_ocupado_total,1930.0,1930
+3305109,São João de Meriti,2023,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_total,684.0,684
+3305109,São João de Meriti,2023,117666,L Atividades imobiliárias,pessoal_ocupado_total,254.0,254
+3305109,São João de Meriti,2023,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_total,1598.0,1598
+3305109,São João de Meriti,2023,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_total,10251.0,10251
+3305109,São João de Meriti,2023,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_total,12750.0,12750
+3305109,São João de Meriti,2023,117788,P Educação,pessoal_ocupado_total,3832.0,3832
+3305109,São João de Meriti,2023,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_total,2424.0,2424
+3305109,São João de Meriti,2023,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_total,490.0,490
+3305109,São João de Meriti,2023,117861,S Outras atividades de serviços,pessoal_ocupado_total,2184.0,2184
+3305109,São João de Meriti,2023,117888,T Serviços domésticos,pessoal_ocupado_total,,-
+3305109,São João de Meriti,2023,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_total,,-
+3305109,São João de Meriti,2022,117897,Total,pessoal_ocupado_assalariado,54023.0,54023
+3305109,São João de Meriti,2022,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_assalariado,,-
+3305109,São João de Meriti,2022,116880,B Indústrias extrativas,pessoal_ocupado_assalariado,,X
+3305109,São João de Meriti,2022,116910,C Indústrias de transformação,pessoal_ocupado_assalariado,2940.0,2940
+3305109,São João de Meriti,2022,117296,D Eletricidade e gás,pessoal_ocupado_assalariado,,X
+3305109,São João de Meriti,2022,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_assalariado,131.0,131
+3305109,São João de Meriti,2022,117329,F Construção,pessoal_ocupado_assalariado,716.0,716
+3305109,São João de Meriti,2022,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_assalariado,15005.0,15005
+3305109,São João de Meriti,2022,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_assalariado,6733.0,6733
+3305109,São João de Meriti,2022,117543,I Alojamento e alimentação,pessoal_ocupado_assalariado,2847.0,2847
+3305109,São João de Meriti,2022,117555,J Informação e comunicação,pessoal_ocupado_assalariado,638.0,638
+3305109,São João de Meriti,2022,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_assalariado,541.0,541
+3305109,São João de Meriti,2022,117666,L Atividades imobiliárias,pessoal_ocupado_assalariado,99.0,99
+3305109,São João de Meriti,2022,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_assalariado,969.0,969
+3305109,São João de Meriti,2022,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_assalariado,7864.0,7864
+3305109,São João de Meriti,2022,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_assalariado,9408.0,9408
+3305109,São João de Meriti,2022,117788,P Educação,pessoal_ocupado_assalariado,3208.0,3208
+3305109,São João de Meriti,2022,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_assalariado,1680.0,1680
+3305109,São João de Meriti,2022,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_assalariado,301.0,301
+3305109,São João de Meriti,2022,117861,S Outras atividades de serviços,pessoal_ocupado_assalariado,943.0,943
+3305109,São João de Meriti,2022,117888,T Serviços domésticos,pessoal_ocupado_assalariado,,-
+3305109,São João de Meriti,2022,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_assalariado,,-
+3305109,São João de Meriti,2023,117897,Total,pessoal_ocupado_assalariado,62684.0,62684
+3305109,São João de Meriti,2023,116830,"A Agricultura, pecuária, produção florestal, pesca e aquicultura",pessoal_ocupado_assalariado,,-
+3305109,São João de Meriti,2023,116880,B Indústrias extrativas,pessoal_ocupado_assalariado,,X
+3305109,São João de Meriti,2023,116910,C Indústrias de transformação,pessoal_ocupado_assalariado,3102.0,3102
+3305109,São João de Meriti,2023,117296,D Eletricidade e gás,pessoal_ocupado_assalariado,,X
+3305109,São João de Meriti,2023,117307,"E Água, esgoto, atividades de gestão de resíduos e descontaminação",pessoal_ocupado_assalariado,131.0,131
+3305109,São João de Meriti,2023,117329,F Construção,pessoal_ocupado_assalariado,820.0,820
+3305109,São João de Meriti,2023,117363,G Comércio; reparação de veículos automotores e motocicletas,pessoal_ocupado_assalariado,14783.0,14783
+3305109,São João de Meriti,2023,117484,"H Transporte, armazenagem e correio",pessoal_ocupado_assalariado,7302.0,7302
+3305109,São João de Meriti,2023,117543,I Alojamento e alimentação,pessoal_ocupado_assalariado,4256.0,4256
+3305109,São João de Meriti,2023,117555,J Informação e comunicação,pessoal_ocupado_assalariado,1744.0,1744
+3305109,São João de Meriti,2023,117608,"K Atividades financeiras, de seguros e serviços relacionados",pessoal_ocupado_assalariado,572.0,572
+3305109,São João de Meriti,2023,117666,L Atividades imobiliárias,pessoal_ocupado_assalariado,121.0,121
+3305109,São João de Meriti,2023,117673,"M Atividades profissionais, científicas e técnicas",pessoal_ocupado_assalariado,1123.0,1123
+3305109,São João de Meriti,2023,117714,N Atividades administrativas e serviços complementares,pessoal_ocupado_assalariado,9649.0,9649
+3305109,São João de Meriti,2023,117774,"O Administração pública, defesa e seguridade social",pessoal_ocupado_assalariado,12748.0,12748
+3305109,São João de Meriti,2023,117788,P Educação,pessoal_ocupado_assalariado,3236.0,3236
+3305109,São João de Meriti,2023,117810,Q Saúde humana e serviços sociais,pessoal_ocupado_assalariado,1790.0,1790
+3305109,São João de Meriti,2023,117838,"R Artes, cultura, esporte e recreação",pessoal_ocupado_assalariado,306.0,306
+3305109,São João de Meriti,2023,117861,S Outras atividades de serviços,pessoal_ocupado_assalariado,1001.0,1001
+3305109,São João de Meriti,2023,117888,T Serviços domésticos,pessoal_ocupado_assalariado,,-
+3305109,São João de Meriti,2023,117892,U Organismos internacionais e outras instituições extraterritoriais,pessoal_ocupado_assalariado,,-
